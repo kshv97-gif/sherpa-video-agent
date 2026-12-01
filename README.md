@@ -9,7 +9,7 @@ One agent handles every article:
 1. **Read** the article (or a single FAQ answer) from its URL.
 2. **Bucket** it ([content_buckets.md](content_buckets.md)):
    - **A, getting started / explainer:** platform, earnings, process. Styled after Zerodha Varsity explainers.
-   - **B, writer craft:** how to write. Covers the top 3–4 points in depth and points to the article for the rest. *Style guide coming soon.*
+   - **B, writer craft:** how to write. Covers the top 3–4 points in depth and points to the article for the rest. Styled after a writing-craft YouTube channel ([style_guide_bucket_B.md](style_guide_bucket_B.md)).
    - **FAQ:** one video under a minute per question.
 3. **Extract** the core idea, key points, examples and figures, each with a verbatim quote.
 4. **Write the screenplay** in the bucket's house style ([style_guide_bucket_A.md](style_guide_bucket_A.md)).
@@ -35,3 +35,4 @@ More options are in [agent/README.md](agent/README.md).
 | `packages/` | Generated packages. The two `A_how-to-earn…` / `A_where-your-money…` files are hand-written references |
 | `content_buckets.md`, `buckets.json` | How every Academy article is bucketed |
 | `style_guide_bucket_A.md` | House style for explainers and FAQ shorts |
+| `style_guide_bucket_B.md` | House style for craft videos |

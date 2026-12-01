@@ -8,13 +8,13 @@ Start with `## 2. Screenplay`, then one `### SCENE n: NAME (m:ss–m:ss)` block 
 - **VO:** or **HOST/VO:**, with the spoken lines as `> ` blockquote lines. Use HOST/VO where an on-camera presenter suits the style guide. Write every line so it also works as voice-only.
 - **BGM:** what the music does in this scene (bed, sting, dip, swell, out).
 - **SFX:** specific sounds tied to specific words or beats.
-- **Visual notes:** what the viewer sees. Use the style guide's visual system (retro windows, grid backgrounds, data callouts, flat 2D characters, list reveals, the key-takeaways window).
+- **Visual notes:** what the viewer sees. Use **only the visual system in the style guide you were given** (its sets, cards, frames, backgrounds and graphics). Never borrow the look of another bucket: Bucket A's retro windows and grid paper don't belong in a Bucket B video, and Bucket B's bookshelf set and book-page cards don't belong in a Bucket A video.
 
 ## Length and pace
 
 - **Bucket A and B:** 3:00 to 4:00 total, with about 480 to 560 spoken words. Pace each scene at 130 to 155 words per minute. Scenes that read numbers aloud can drop to about 120. The time range in each scene heading must match its word count.
 - **FAQ:** under 60 seconds, with 3 or 4 scenes: the question on screen, the answer, and one next step or link. Use the whole answer. Don't add anything.
-- **Bucket B:** cover only the extraction's `top_items_for_video`, each in depth with its example from the article. The closing scene names what is left in the article (for example "6 more types in the full article").
+- **Bucket B:** pace at 145 to 160 words per minute (about 500 to 580 words). Cover only the extraction's `top_items_for_video`, each in depth with its example from the article. The closing scene names what is left in the article (for example "6 more types in the full article").
 
 ## Staying true to the article
 
