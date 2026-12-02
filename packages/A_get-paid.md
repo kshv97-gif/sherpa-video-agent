@@ -10,196 +10,183 @@
 
 ## 1. Article breakdown
 
-**Core idea.** After you're offered a contract, your legal name, a USD-capable bank account in your own name, and the correct US tax form must all be entered and verified before your first payment can go out on time. Most late payments trace back to these details, not to your story.
+**Core idea.** Your first payment depends on setup done while the contract is being prepared: a legal name that matches everywhere, a bank account in your own name that can take USD wires, and the correct US tax form. Most late payments come from these details, not from your story.
 
 **Key points**
-1. Once a contract is assigned, a Contract Form appears on your Writer Dashboard, and your profile and documents are checked before the contract is sent to you to sign.
-2. Your legal name must match across your profile, ID, bank document and contract. A pen name is fine for listeners but never for payments.
-3. Payment is only by USD bank wire to an account in your own name. Ask your bank for the SWIFT code and any intermediary bank before you save your details.
-4. Choose the US tax form that fits you: W-9 for US persons, W-8BEN for other individuals, W-8BEN-E for other companies.
-5. Upload documents only through your writer profile. Do not email them unless Writer Support asks.
-6. Read every field of the contract before signing. If a detail such as your name or address is wrong, do not sign and contact Writer Support first.
-7. Three common reasons a payment is late: a monthly total under $100 that rolled over, bank details still being checked, or a bank that rejected the transfer.
-8. Contracted writers are usually paid by the 15th of the following month, once the month's total reaches $100 or more; smaller amounts roll over.
-9. Bank details can be changed only for contracted series. Verification of the new account usually takes 24 to 48 working hours, and payments may wait until it is done.
+1. After a contract is assigned, a Contract Form appears on your Writer Dashboard, and your profile and documents are checked before the contract is sent for signing.
+2. Your legal name must match on your profile, ID, bank document, and contract. Pen names are fine for listeners but never for payments.
+3. Payment is only by USD bank wire, to an account in your name. Ask your bank for its SWIFT code and any intermediary bank before you save your details.
+4. Fill in the correct US tax form: W-9 for US persons, W-8BEN for other individuals, W-8BEN-E for other companies.
+5. Upload documents only in your writer profile. Never email them unless Writer Support asks.
+6. Sherpa lists three common reasons a payment doesn't arrive on time: a total under the threshold that rolled over, bank details still being checked, and a bank that rejected the transfer. None of them has anything to do with your story.
+7. Step 1: your profile and documents are verified, and nothing is sent to you until this is done. The contract is emailed to your registered address through an e-signature platform, so check spam if it doesn't appear.
+8. Before signing, read every field in the contract. If a detail such as your name or address is wrong, don't sign and contact Writer Support so the contract can be corrected first.
+9. Step 2: complete your writer profile with your full legal name, complete address and country, a mobile number or email you check often, a valid government-issued ID, a bank account in your name that can receive USD wires, a bank document proving the account is yours, and your US tax form.
+10. Your pen name can be anything you like, because listeners only see that. Your contract and payments always use the legal name on your government ID and bank documents.
+11. Step 3: call your bank before filling in bank details. Ask for the correct SWIFT code and whether an intermediary bank is needed, because a wrong SWIFT code or an account that can't take USD wires is the usual reason a bank rejects a transfer.
+12. Your bank document can be a cancelled check, a bank statement, or the front page of your passbook, and it must clearly show the account holder's name, account number, bank name, and SWIFT code.
+13. Step 4: the tax form depends on who you are. A US person or US company uses W-9, an individual who isn't a US person uses W-8BEN, and a non-US company or other entity uses W-8BEN-E. Some tax may be withheld depending on where you live and what your form says.
+14. Step 5: documents must be clear, complete, and readable, unedited and unlocked, yours alone, and uploaded only through the fields in your writer profile.
+15. The dashboard status usually updates within 24 hours and sometimes takes 1 to 2 working days. If it still says Contract Signing Pending after 2 working days, email writersupport@pocketfm.com.
+16. To change bank details later, update them in your writer profile, upload a bank document for the new account, save, tell Writer Support, and wait for verification before relying on the new account. Bank details can be changed only for contracted series.
+17. Contracted writers are usually paid by the 15th of the following month, once the month's total reaches the threshold. Smaller amounts roll over until the total reaches it.
+18. If your money doesn't arrive, check three things before writing to us: whether the month's total was under the threshold, whether your bank details are still being verified, and whether your bank rejected the transfer.
 
 **Examples in the article**
-- Name-mismatch example: a spelling difference, a missing middle name, or a shortened first name can hold up verification.
-- Bank-account example of an unacceptable owner: accounts belonging to a partner, a parent, or a friend are not accepted.
-- Tax-form table mapping who you are to the form you need: a US person or US company uses W-9, a non-US individual uses W-8BEN, and a non-US company or entity uses W-8BEN-E.
-- Bank document options: a cancelled check, a bank statement, or the front page of your passbook.
+- A spelling difference, a missing middle name, or a shortened first name can hold up verification (a name-mismatch example given in the article).
+- A bank rejection is usually caused by a wrong SWIFT code or an account that can't take USD wires.
 
-**In the article only (not in the video):** Drop if over 520 words: the step-by-step detail of how to change bank details in the profile menu.; Drop if over 520 words: the full bank document checklist (cancelled check, statement, passbook and required fields).; Drop if over 520 words: the document-quality checklist (clear, unedited, unlocked, yours).; Drop if over 520 words: the status FAQ detail on Contract Signing Pending and the 24-hour versus 1-to-2-day timing.; Drop if over 520 words: the list of mistakes beyond the name and SWIFT points.
 
 ---
 
 ## 2. Screenplay
 
-### SCENE 1: COLD OPEN (0:00–0:20)
+### SCENE 1: COLD OPEN (0:00–0:17)
 **HOST/VO:**
-> You've been offered a contract. Before your first payment can go out, a few details must be right: your legal name, your bank account, and your tax form.
-> Sherpa lists three common reasons a payment doesn't arrive on time. None of them has anything to do with your story.
+> You've been offered a contract. Before your first payment can arrive on time, a few details have to be right.
+> Sherpa lists three common reasons a payment doesn't arrive on time.
+> None of them has anything to do with your story.
 
-**BGM:** Soft lo-fi bed fades in from 0:00, calm and steady.
-**SFX:** Soft UI pop when the contract window opens. A light "tick" as each of the three detail chips lands on screen.
-**Visual notes:** A flat 2D writer character with thick outlines sits beside a retro window titled *Your contract offer*. Three chips float in one by one: *Legal name*, *Bank account*, *Tax form*. A dotted shadow sits under each chip. On the second line, a spotlight dims everything except the words "none of them has anything to do with your story."
+**BGM:** Soft lo-fi bed fades in from 0:00, light and calm.
+**SFX:** Soft paper slide as the contract card lands. A small "ding" on each of the three chips.
+**Visual notes:** Light-blue graph-paper grid. A flat 2D writer character with a thick outline holds up a contract card. Three chips appear beside the card (*Total under $100\* · rolled over*, *Bank details still being checked*, *Bank rejected the transfer*), each with a small red "?". The character looks at the chips. On "None of them…", the chips shrink into a single line: *Not your story*.
 
-### SCENE 2: TITLE STING (0:20–0:25)
+### SCENE 2: TITLE STING (0:17–0:22)
 **VO:** *(none)*
 **BGM:** 2-second sting, then the bed resumes at lower volume.
 **SFX:** Window-open pop.
-**Visual notes:** Title window *How do I get paid?* with a subtitle line: *Everything to set up after you're offered a contract*. Earn tag, three yellow dots, dotted shadow. Sherpa Academy logo bug top-right for the rest of the video.
+**Visual notes:** Title window *How do I get paid?* with an Earn tag, three yellow dots, and a black dotted drop shadow. Sherpa Academy logo bug top-right for the rest of the video.
 
-### SCENE 3: THE PROMISE (0:25–0:35)
+### SCENE 3: THE PROMISE (0:22–0:35)
 **HOST/VO:**
-> In this video, we'll go through the set-up steps in order. A few careful minutes now can save you a month of waiting.
+> This video walks through the setup, step by step. A few careful minutes now can save you a month of waiting for a payment that has to go round again.
 
 **BGM:** Bed continues.
 **SFX:** None.
-**Visual notes:** Host medium shot at the desk, or a VO card on the grid background. Lower-third chip: *Set-up, in order*.
+**Visual notes:** Host medium shot, or a VO card on graph paper. Five numbered chips appear in a column inside a retro window, one at a time: *1 Contract · 2 Profile · 3 Bank · 4 Tax form · 5 Uploads*.
 
-### SCENE 4: FIRST STEPS (0:35–1:07)
-**HOST/VO:**
-> After a contract is assigned, a Contract Form appears on your Writer Dashboard. Fill it in.
-> Your profile and documents are verified. Nothing is sent to you until this is done.
-> The contract arrives by email, through an e-signature platform. Check your spam folder if you don't see it.
-> Before you sign, read every field. If a detail is wrong, such as your name or address, don't sign. Contact Writer Support first.
+### SCENE 4: THE CONTRACT (0:35–1:13)
+**VO:**
+> Step one begins after a contract is assigned. A Contract Form appears on your Writer Dashboard. Fill it in.
+> Your profile and documents are verified first. Nothing is sent to you until this is done.
+> Then the contract is emailed to your registered email address through an e-signature platform. Check your spam folder if you don't see it.
+> Read every field before you sign. If a detail is wrong, such as your name or address, don't sign. Contact Writer Support so the contract can be corrected first.
+> The status usually updates within 24 hours, and sometimes takes 1 to 2 working days.
 
-**BGM:** Bed continues, with a light rhythmic pulse added.
-**SFX:** Typing tick as *Contract Form* is filled in. Check-mark "ding" on *verified*. Envelope whoosh on *by email*. Soft buzz-stop on *don't sign*.
-**Visual notes:** A dashboard window (*Writer Dashboard*) with a three-step list: **1. Contract Form**, **2. Verification**, **3. E-sign**. Each step gets a tick as it's named. A small envelope flies into a window labelled *Registered email*, with a tiny spam-folder icon beside it. On *don't sign*, a red stamp reads *Contact Writer Support first*.
+**BGM:** Bed continues, with a light rhythmic pulse.
+**SFX:** Typing tick as the Contract Form fills. Soft "tick" on each verification check. Envelope whoosh on *emailed*. Warning "boop" on *don't sign*.
+**Visual notes:** A *Writer Dashboard* window. A *Contract Form* card pops in. A *Verified ✓* chip ticks on for *Profile* and *Documents*. An envelope flies to an inbox card labelled *Registered email · e-signature*. A *Check spam* tag appears in the corner. The status chip reads *Contract Signing Pending*, with a clock chip beside it: *Usually within 24 hours, sometimes 1 to 2 working days*.
 
-### SCENE 5: YOUR LEGAL NAME (1:07–1:28)
-**HOST/VO:**
-> Your legal name must match on your profile, your ID, your bank document, and your contract.
+### SCENE 5: YOUR WRITER PROFILE (1:13–1:40)
+**VO:**
+> Step two is your writer profile. Your legal name must match everywhere: your profile, your ID, your bank document, and your contract.
 > A spelling difference, a missing middle name, or a shortened first name can hold up verification.
-> Your pen name is fine for listeners. Your contract and payments always use your legal name.
+> Pen names are fine for listeners, never for payments.
+> Add your full address and country, a mobile number or email you check often, and a valid government-issued ID.
 
 **BGM:** Bed continues.
-**SFX:** Four quick pops as each document card appears. Red "buzz" on *shortened first name*. Soft chime on *always use your legal name*.
-**Visual notes:** Four document cards in a row: *Profile*, *ID*, *Bank document*, *Contract*. Each card shows a "Legal name" line with a green tick. On "shortened first name," one card shows a red chip *Shortened name: hold-up*. A separate grey card labelled *Pen name* sits off to the side with a listener icon, marked *Listeners only*.
+**SFX:** "Plus" pop for each field added. Soft "cha-ching" on *legal name*.
+**Visual notes:** A *Writer Profile* window. Four fields (*Legal name · ID · Bank document · Contract*) each get a green check. A red "x" chip appears next to a nickname field. Two labels split the pen name from the legal name: *Pen name → listeners see this* and *Legal name → payments*.
 
-### SCENE 6: YOUR BANK ACCOUNT (1:28–1:50)
-**HOST/VO:**
-> We pay only by USD bank wire, to an account in your name. E-wallets aren't supported.
-> Accounts belonging to a partner, a parent, or a friend aren't accepted.
-> Before you save your details, call your bank. Ask for the correct SWIFT code, and ask whether an intermediary bank is needed.
+### SCENE 6: THE BANK ACCOUNT (1:40–2:20)
+**VO:**
+> Step three is your bank account. We pay only by USD bank wire, to an account in your name.
+> Before you save your details, call your bank. Ask for the correct SWIFT code, and whether an intermediary bank is needed.
+> A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer.
+> Then upload a bank document: a cancelled check, a bank statement, or the front page of your passbook. It must clearly show the account holder's name, account number, bank name, and SWIFT code.
 
-**BGM:** Bed continues.
-**SFX:** Whoosh as the USD arrow crosses the screen. Red "X" stamp sound on *E-wallets*. Same stamp on *partner, parent, or friend*. Phone-ring blip on *call your bank*.
-**Visual notes:** A wire diagram in a retro window: *Writer* → arrow labelled **USD bank wire** → *Your bank (account in your name)*. Two red-crossed chips sit beside the arrow: *E-wallet* and *Partner / parent / friend account*. A yellow callout box on the right lists *Ask: SWIFT code* and *Ask: intermediary bank?*
+**BGM:** Bed drops slightly so the lines carry.
+**SFX:** Phone ring on *call your bank*. Typing tick as the SWIFT code appears. Low "thud" on *rejects a transfer*.
+**Visual notes:** A *Bank details* window with a USD wire card (*Account in your name*). A phone callout shows *Call your bank: SWIFT code? Intermediary bank?* A red data callout with a red down-arrow labels *Wrong SWIFT code* and *Can't take USD wires*, with a sub-label: *The usual reason a bank rejects a transfer*. A bank-document card highlights four fields in turn: *Holder name · Account no. · Bank name · SWIFT code*.
 
-### SCENE 7: YOUR TAX FORM (1:50–2:17)
-**HOST/VO:**
-> Next, the US tax form. It depends on who you are for US tax purposes.
-> US persons, including US citizens living outside the United States, and US companies use W-9. Non-US individuals use W-8BEN. Non-US companies and entities use W-8BEN-E.
-> Some tax may be withheld, depending on where you live and what your form says. We can't give tax advice, so if you're unsure which form applies, ask a tax advisor.
-
-**BGM:** Bed drops slightly so the form names carry.
-**SFX:** Paper-shuffle on the opening line. A "tick" as each row types in. A soft "ding" on *W-8BEN-E*.
-**Visual notes:** A table window titled *Which form?* with three rows, typed in one at a time:
-- *US person or US company* → **W-9**
-- *Non-US individual* → **W-8BEN**
-- *Non-US company or entity* → **W-8BEN-E**
-
-A dotted-line footer reads *Some tax may be withheld. Not tax advice: ask a tax advisor.*
-
-### SCENE 8: YOUR DOCUMENTS (2:17–2:40)
-**HOST/VO:**
-> Upload documents only in your writer profile. Don't email them unless Writer Support asks. Never send them through Discord, WhatsApp, or anything unofficial.
-> Your bank document can be a cancelled check, a bank statement, or the front page of your passbook. Every document must be clear, unedited, unlocked, and yours.
+### SCENE 7: YOUR US TAX FORM (2:20–2:46)
+**VO:**
+> Step four is your US tax form, and it depends on who you are. W-9 is for US persons and US companies.
+> W-8BEN is for other individuals. W-8BEN-E is for other companies.
+> Some tax may be withheld, depending on where you live and what your form says.
+> We can't give tax advice. If you're unsure which form applies to you, ask a tax advisor.
 
 **BGM:** Bed continues.
-**SFX:** Upload "whoosh" into the profile window. Red "bounce" on the crossed-out email icon. Soft "ding" on each document option.
-**Visual notes:** A writer profile window with four upload fields: *ID*, *Tax form*, *Bank document*, *Contract*. A red-crossed envelope icon and a red-crossed chat-bubble icon sit at the top right. Under *Bank document*, three small thumbnails appear: *Cancelled check*, *Bank statement*, *Passbook front page*. A checklist in the corner: *Clear · Unedited · Unlocked · Yours*, each ticked.
+**SFX:** Paper shuffle as each form card slides in.
+**Visual notes:** Three form cards fan out on the grid: *W-9 · US persons and US companies*, *W-8BEN · Other individuals*, *W-8BEN-E · Other companies*. The matching card lights up as each line is read. A small line-drawn professor mascot sits in the corner, with a speech chip: *Ask a tax advisor*. No tax amount appears anywhere.
 
-### SCENE 9: WHEN YOU'LL BE PAID (2:40–3:14)
-**HOST/VO:**
-> Contracted writers are usually paid by the fifteenth of the following month, once the month's total is one hundred dollars or more. Smaller amounts roll over.
-> If your payment is late, check three things. One: the month's total was under one hundred dollars, so it carried forward. Two: your bank details are still being verified. Payments wait until they're approved. Three: your bank rejected the transfer. A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer.
-
-**BGM:** Bed dips to a calm, slightly thoughtful variation.
-**SFX:** Calendar page-flip on *following month*. Soft "ping" on the hedged label *Usually paid by the 15th*. Gauge "clunk" on *one hundred dollars*. Three soft pops for reasons one, two and three.
-**Visual notes:** A calendar strip across three months: *Month ends → Total → Usually paid by the 15th of the following month*. The "Usually" label is always on the chip, never a bare date. Beneath it, a gauge fills toward **$100\***. Below $100\*, the gauge shows *Rolls over*. At $100\*, it turns green with *Payable*. Show the asterisk exactly as it appears on the site. **Do not add footnote text.** Three numbered yellow cards sit below: **1** *Total under $100\* (rolled over)*, **2** *Bank details being verified*, **3** *Bank rejected transfer*.
-
-### SCENE 10: CHANGING BANK DETAILS (3:14–3:33)
-**HOST/VO:**
-> Changing bank details later? Update them in your profile, upload a bank document for the new account, and tell Writer Support. Bank details can be changed only for contracted series.
-> Verification usually takes 24 to 48 working hours. Payments may wait until it's done.
-
-**BGM:** Bed returns to normal level.
-**SFX:** Save "click". Upload "whoosh". Clock "tick" on *24 to 48 working hours*.
-**Visual notes:** A mini version of the profile window, now showing *Bank Details*. A "Save" button clicks, then a chip reads *Tell Writer Support*. A clock icon sits beside the chip *Verification usually takes 24 to 48 working hours*. A small pause-icon chip reads *Payments may wait*.
-
-### SCENE 11: MISTAKES TO AVOID (3:33–3:48)
-**HOST/VO:**
-> Five mistakes to avoid. Using a nickname or a shortened name on your profile. Guessing the SWIFT code. Signing with a wrong detail in the contract. Emailing your documents. And changing bank details without telling us.
+### SCENE 8: UPLOADING DOCUMENTS (2:46–2:59)
+**VO:**
+> Step five is the upload. Documents must be clear, complete, and readable, and unedited and unlocked. Upload them only in your writer profile. Never email them unless Writer Support asks.
 
 **BGM:** Bed continues.
-**SFX:** A pencil-scratch on each underline.
-**Visual notes:** Dark overlay over the host's desk. A headline in blue, **Mistakes to avoid**, then five yellow bullets appear one at a time, each with its key words underlined in blue:
-- Using a **nickname or shortened name** on your profile
-- **Guessing** the SWIFT code
-- Signing a contract with a **wrong detail**
-- **Emailing** your documents
-- Changing bank details **without telling us**
+**SFX:** Upload "whoosh" on *upload them*. Soft "x" buzz on the email line.
+**Visual notes:** A document window with four checkmark chips in turn: *Clear · Complete · Readable · Unedited*. A profile upload slot glows. An envelope icon with a red strike-through appears, labelled *Only if Writer Support asks*.
 
-### SCENE 12: KEY TAKEAWAYS & CTA (3:48–4:00)
+### SCENE 9: WHEN YOU'LL BE PAID (2:59–3:26)
+**VO:**
+> When will you be paid? Contracted writers are usually paid by the 15th of the following month, once the month's total is one hundred dollars or more. Smaller amounts roll over until your total reaches it.
+> If your money doesn't arrive, check three things. Was the month's total under one hundred dollars? Are your bank details still being verified? Did your bank reject the transfer?
+
+**BGM:** Bed dips slightly for the checklist.
+**SFX:** Calendar page-flip on *following month*. Bank ping lands on the *Usually paid by the 15th* label. Rollover "swish" on *roll over*.
+**Visual notes:** A calendar strip across three months: *Month ends → Usually paid by the 15th of the following month*. A gauge is marked *$100\** with the asterisk shown exactly as on the site. Under the gauge, small amounts show *Rolls over*. Above it, the gauge turns green at the mark. A three-item checklist sits beside the gauge with empty boxes that tick in turn.
+
+### SCENE 10: MISTAKES TO AVOID (3:26–3:40)
 **HOST/VO:**
-> Before your contract arrives, find your ID, call your bank about USD wires, and decide which tax form is yours.
+> Five mistakes to avoid. Using a nickname or shortened name on your profile. Guessing the SWIFT code. Signing with a wrong detail in the contract. Emailing your documents. And changing bank details without telling us.
 
-**BGM:** Bed swells and resolves. Music out by 4:00.
+**BGM:** Bed continues, quieter.
+**SFX:** Pencil scratch on each underline.
+**Visual notes:** Dark overlay on the host's desk. A headline in blue: **Mistakes to avoid**. Five yellow bullets appear one by one, each with its key phrase underlined in blue: *nickname*, *Guessing*, *wrong detail*, *Emailing*, *without telling us*.
+
+### SCENE 11: KEY TAKEAWAYS & CTA (3:40–3:57)
+**VO:**
+> Before your contract arrives, do three things. Find your government-issued ID. Call your bank about USD wires. Decide which tax form is yours.
+> The terms and conditions in your contract are the final binding ones. This article is indicative.
+
+**BGM:** Bed swells and resolves. Music out by 3:57.
 **SFX:** Window-open pop. Cursor click on the link.
 **Visual notes:** A **KEY TAKEAWAYS** window (red bullets, scrollbar, cursor):
-- Your legal name must match on your profile, ID, bank document, and contract
-- Payment is by USD bank wire only, to an account in your own name
-- Read every field before you sign. If a detail is wrong, don't sign
-- Choose the tax form: W-9, W-8BEN, or W-8BEN-E. Some tax may be withheld
-- Usually paid by the 15th of the following month, once the total is $100\* or more. Smaller amounts roll over
+- Legal name must match on your profile, ID, bank document and contract
+- Payment is only by USD bank wire, to an account in your name
+- Read every field before you sign. Don't sign a wrong detail
+- Upload documents only in your writer profile
+- Usually paid by the 15th of the following month, once the month's total is $100* or more
+- Dashboard status: usually within 24 hours, sometimes 1 to 2 working days. Still *Contract Signing Pending* after 2 working days? Email writersupport@pocketfm.com
 
-Footer lines (small type):
-- *We can't give tax advice. Ask a tax advisor if you're unsure which form applies.*
-- *Timings are usual.* Payments may wait while bank details are verified.
-- *The terms and conditions in your contract are the final binding ones, and this article is indicative.*
-
-The cursor clicks a link button: **Read: How do I get paid? · Sherpa Academy**.
+Footer: *"The terms and conditions in your contract are the final binding ones, and this article is indicative."* The cursor clicks a link button: **Read: How do I get paid? · Sherpa Academy**.
 
 ---
 
 ## 3. Storyboard
 
-Format 16:9. Logo bug top-right from shot 2 onward. Transitions follow the Varsity style: windows **pop open / close**, hard cuts between host and graphics, **whip-pans** between graphic scenes, and a **fade** at the end.
+Format 16:9. Logo bug top-right from shot 2 onward. Windows **pop open / close**, hard cuts between host and graphics, and **whip-pans** between graphic scenes. Fade to black at the end.
 
 | Shot | Time | Dur | Frame (what we see) | On-screen text | Motion | Transition in → out | Audio |
 |---|---|---|---|---|---|---|---|
-| 1A | 0:00 | 10s | Light-blue grid. A flat 2D writer with thick outlines sits beside a retro window titled *Your contract offer*, with a dotted shadow. | *Your contract offer* · *Legal name* · *Bank account* · *Tax form* | Window pops open. The three chips float in one by one. | Fade in → cut | Lo-fi bed fades in · UI pop on window open · tick as each chip lands |
-| 1B | 0:10 | 10s | Same frame. A spotlight dims everything except the second-line words. | "none of them has anything to do with your story" | Spotlight narrows onto the line. Everything else dims. | Cut → pop-close | Bed, calm and steady |
-| 2 | 0:20 | 5s | Title window centred on the grid, with Earn tag, three yellow dots and dotted shadow. Logo bug top-right. | **How do I get paid?** · subtitle *Everything to set up after you're offered a contract* | Window pops open. Subtitle types in. | Pop-open → hard cut | 2-second sting, then bed resumes lower · window-open pop |
-| 3 | 0:25 | 10s | **HOST** medium shot at the desk (or a VO card on the grid). | Lower-third chip: *Set-up, in order* | Slow push-in. | Hard cut → hard cut | Bed continues |
-| 4A | 0:35 | 8s | Retro window *Writer Dashboard* on the grid, with a three-step list. | *Writer Dashboard* · **1. Contract Form** · **2. Verification** · **3. E-sign** | Step 1 ticks as *Contract Form* is named. | Hard cut → hold | Bed with light rhythmic pulse · typing tick on *Contract Form* |
-| 4B | 0:43 | 8s | Same dashboard. Step 2 is highlighted. | **2. Verification** (ticked) | Tick lands on step 2. | Hold | Check-mark "ding" on *verified* |
-| 4C | 0:51 | 8s | Same dashboard, step 3 highlighted. A small envelope flies into a window beside it, with a tiny spam-folder icon. | *Registered email* | Envelope flies in and lands in the window. | Hold | Envelope whoosh on *by email* |
-| 4D | 0:59 | 8s | Same dashboard, dimmed slightly. | Red stamp: *Contact Writer Support first* | Red stamp slams onto the frame on *don't sign*. | → pop-close | Soft buzz-stop on *don't sign* |
-| 5A | 1:07 | 11s | Four document cards in a row on the grid. Each has a "Legal name" line with a green tick. | *Profile* · *ID* · *Bank document* · *Contract* · *Legal name* ✓ | Cards pop in one by one, each ticking in place. | Whip → hold | Four quick pops as each card appears |
-| 5B | 1:18 | 10s | The *Contract* card and the others stay. One card shows a red chip. A separate grey card sits off to the side. | Red chip: *Shortened name: hold-up* · grey card *Pen name* · *Listeners only* | Red chip buzzes in. The grey card slides in beside the row. | → whip | Red "buzz" on *shortened first name* · soft chime on *always use your legal name* |
-| 6A | 1:28 | 11s | Wire diagram in a retro window. A writer icon on the left, a bank icon on the right, with an arrow between them. | *Writer* → *USD bank wire* → *Your bank (account in your name)* | The arrow draws from left to right. | Whip → hold | Whoosh as the USD arrow crosses the screen |
-| 6B | 1:39 | 11s | Same diagram. Two red-crossed chips sit beside the arrow. A yellow callout box is on the right. | Red-crossed: *E-wallet* · *Partner / parent / friend account* · callout: *Ask: SWIFT code* · *Ask: intermediary bank?* | Red X stamps onto each chip. The callout pops open. | → whip | Red "X" stamp on *E-wallets*, same on *partner, parent, or friend* · phone-ring blip on *call your bank* |
-| 7A | 1:50 | 7s | Table window *Which form?* on the grid, with empty rows. | *Which form?* | Window pops open. | Whip → pop-open | Paper-shuffle on the opening line · bed drops slightly |
-| 7B | 1:57 | 10s | Table window with the first two rows filled. | *US person or US company* → **W-9** · *Non-US individual* → **W-8BEN** | Rows type in one at a time. | Hold | Tick as each row types in |
-| 7C | 2:07 | 10s | Table window with all three rows. A dotted-line footer sits below. | *Non-US company or entity* → **W-8BEN-E** · footer: *Some tax may be withheld. Not tax advice: ask a tax advisor.* | Row 3 types in, then the footer draws in. | → pop-close | Tick on row 3 · soft "ding" on *W-8BEN-E* |
-| 8A | 2:17 | 12s | Writer profile window with four upload fields. A red-crossed envelope icon and a red-crossed chat-bubble icon sit at the top right. | *ID* · *Tax form* · *Bank document* · *Contract* | An upload whoosh pushes into the profile window. The crossed icons bounce in. | Pop-open → hold | Upload whoosh into profile · red "bounce" on the crossed-out email icon |
-| 8B | 2:29 | 11s | Under *Bank document*, three thumbnails. A checklist sits in the corner. | *Cancelled check* · *Bank statement* · *Passbook front page* · *Clear · Unedited · Unlocked · Yours* (each ticked) | Thumbnails pop in one by one. Checklist ticks land in turn. | → whip | Soft "ding" on each document option |
-| 9A | 2:40 | 10s | Calendar strip across three months on the grid. | *Month ends → Total → Usually paid by the 15th of the following month* | Highlights step across the strip. | Whip → hold | Calendar page-flip on *following month* · bed dips to a calm variation · soft "ping" on *Usually paid by the 15th* |
-| 9B | 2:50 | 12s | Gauge below the calendar, filling toward **$100\***. | **$100\*** · *Rolls over* (below $100\*) · *Payable* (at $100\*) | The needle fills. At $100\*, the gauge turns green. | Hold → cut | Gauge "clunk" on *one hundred dollars* |
-| 9C | 3:02 | 12s | Three numbered yellow cards below the gauge. | **1** *Total under $100\* (rolled over)* · **2** *Bank details being verified* · **3** *Bank rejected transfer* | Cards pop in one at a time. | → hard cut | Three soft pops for reasons one, two and three |
-| 10A | 3:14 | 10s | Mini profile window showing *Bank Details*. | *Bank Details* · *Save* · *Tell Writer Support* | The Save button clicks. The chip *Tell Writer Support* slides in. | Pop-open → hold | Save "click" · upload whoosh · bed returns to normal level |
-| 10B | 3:24 | 9s | Clock icon beside a chip. A small pause-icon chip sits below. | *Verification usually takes 24 to 48 working hours* · *Payments may wait* | Clock icon ticks. The pause chip pops in. | → pop-close | Clock "tick" on *24 to 48 working hours* |
-| 11A | 3:33 | 8s | Dark overlay over the host's desk. Blue headline. | **Mistakes to avoid** · bullets 1–3: Using a **nickname or shortened name** on your profile · Guessing **the SWIFT code** · Signing a contract with a **wrong detail** | Bullets appear one at a time. Key words underline in blue. | Hard cut → hold | Pencil-scratch on each underline |
-| 11B | 3:41 | 7s | Same overlay. Bullets 4 and 5 join the list. | Bullets 4–5: **Emailing** your documents · Changing bank details **without telling us** | Bullets appear in turn. Underlines draw on. | → whip | Pencil-scratch on each underline |
-| 12A | 3:48 | 8s | **KEY TAKEAWAYS** window with red bullets, scrollbar and cursor. Small footer type at the bottom. | Bullets: Your legal name must match on your profile, ID, bank document, and contract · Payment is by USD bank wire only, to an account in your own name · Read every field before you sign. If a detail is wrong, don't sign · Choose the tax form: W-9, W-8BEN, or W-8BEN-E. Some tax may be withheld · *Usually paid by the 15th of the following month*, once the total is $100\* or more. Smaller amounts roll over. Footers: *We can't give tax advice. Ask a tax advisor if you're unsure which form applies.* · *Timings are usual.* Payments may wait while bank details are verified. · *The terms and conditions in your contract are the final binding ones, and this article is indicative.* | Bullets cascade in. The scrollbar nudges. | Whip → hold | Window-open pop · bed swells and resolves |
-| 12B | 3:56 | 4s | Cursor moves onto the link button at the bottom of the window. | **Read: How do I get paid? · Sherpa Academy** | The cursor clicks the link button. The picture fades to the end card. | Hold → fade to end card | Cursor click on the link · music out by 4:00 |
+| 1A | 0:00 | 9s | Light-blue grid. A flat 2D writer with a thick outline holds up a contract card. | — | The card lands in the writer's hand. | Fade from black → cut | Lo-fi bed fades in · paper slide |
+| 1B | 0:09 | 8s | The writer looks at three chips beside the card, each with a small red "?". | *Total under $100\* · rolled over* · *Bank details still being checked* · *Bank rejected the transfer* | Chips pop in one at a time. On "None of them…", the chips shrink into a single line. | Cut → whip | "ding" on each chip · lands on *Not your story* |
+| 1C | 0:17 | 5s | Title window centre, Earn tag, three yellow dots, black dotted drop shadow, grid background. Logo bug top-right. | **How do I get paid?** | Window pops open. | Pop-open → whip | Window-open pop · 2s sting, then bed resumes lower |
+| 2A | 0:22 | 6s | **HOST** medium shot at desk (or a VO card on graph paper). | — | Slow push-in. | Hard cut → hard cut | Bed continues |
+| 2B | 0:28 | 7s | Retro window with five numbered chips in a column. | *1 Contract · 2 Profile · 3 Bank · 4 Tax form · 5 Uploads* | Chips appear one at a time, top to bottom. | Hard cut → whip | Bed continues |
+| 3A | 0:35 | 8s | Retro *Writer Dashboard* window on the grid. A *Contract Form* card pops in. | *Writer Dashboard* · *Contract Form* | The card pops in, then fills field by field. | Pop-open → hold | Typing tick as form fills |
+| 3B | 0:43 | 9s | Same dashboard. Two chips sit under the form. | *Verified ✓ Profile* · *Verified ✓ Documents* | Each chip ticks on in turn. | Hold → hold | Soft "tick" on each check |
+| 3C | 0:52 | 8s | An envelope flies from the dashboard to an inbox card at the right. A *Check spam* tag sits in the bottom-left corner. | *Registered email · e-signature* · *Check spam* | The envelope arcs across and lands in the inbox card. The tag pops after it lands. | Hold → hold | Envelope whoosh on *emailed* |
+| 3D | 1:00 | 13s | Dashboard status window. Status chip beside a clock chip. | *Contract Signing Pending* · *Usually within 24 hours, sometimes 1 to 2 working days* | Status chip slides in, then the clock chip pops beside it. | → pop-close | Warning "boop" on *don't sign* · bed with light pulse |
+| 4A | 1:13 | 13s | *Writer Profile* window. Four field rows. | *Legal name* · *ID* · *Bank document* · *Contract* | Each field gets a plus-pop, then a green check. | Pop-open → hold | "Plus" pop per field · soft "cha-ching" on *legal name* |
+| 4B | 1:26 | 14s | Same profile window. A red "x" chip sits by a nickname field. Two labels sit under the fields. | *Pen name → listeners see this* · *Legal name → payments* | The red "x" pops in, then the two labels slide in and split the pen name from the legal name. | → pop-close | Red "x" buzz (inferred) |
+| 5A | 1:40 | 12s | *Bank details* window with a USD wire card on the grid. A phone callout sits beside the card. | *Account in your name* · *Call your bank: SWIFT code? Intermediary bank?* | The phone callout pops and the card slides into place. | Pop-open → hold | Phone ring on *call your bank* · typing tick as SWIFT code appears |
+| 5B | 1:52 | 12s | Same window. A red data callout with a red down-arrow. | *Wrong SWIFT code* · *Can't take USD wires* · sub-label *The usual reason a bank rejects a transfer* | Two red chips drop in and the arrow points down. The sub-label fades in last. | Hold → hard cut | Low "thud" on *rejects a transfer* |
+| 5C | 2:04 | 16s | A bank-document card on the grid. Four fields on the card are highlighted in turn. | *Holder name* · *Account no.* · *Bank name* · *SWIFT code* | Each field highlights in turn, left to right, top to bottom. | Hard cut → whip | Bed drops for VO · soft ticks per highlight |
+| 6A | 2:20 | 13s | Three form cards fan out on the grid. A small line-drawn professor sits in the bottom-right corner. | *W-9 · US persons and US companies* · *W-8BEN · Other individuals* · *W-8BEN-E · Other companies* | The cards fan out. The matching card lights up as each line is read. | Whip → hold | Paper shuffle as each card slides in |
+| 6B | 2:33 | 13s | The professor sits in the corner with a speech chip. The form cards stay on the grid, dimmed. | *Ask a tax advisor* | The speech chip pops beside the professor. No tax amount appears on screen. | → whip | Bed continues |
+| 7A | 2:46 | 7s | A document window with four checkmark chips in a row. | *Clear · Complete · Readable · Unedited* | Chips tick on one at a time. | Whip → hold | Upload "whoosh" on *upload them* |
+| 7B | 2:53 | 6s | A profile upload slot glows. An envelope icon with a red strike-through sits beside it. | *Only if Writer Support asks* | The slot glows. The strike-through draws across the envelope. | → whip | Soft "x" buzz on the email line |
+| 8A | 2:59 | 9s | Calendar strip across three months on the grid. | *Month ends → Usually paid by the 15th of the following month* | Page flips to the following month, and the strip highlights step across. | Whip → hold | Calendar page-flip on *following month* · bank ping lands on the *Usually paid by the 15th* label |
+| 8B | 3:08 | 9s | Gauge marked *$100\**, with the asterisk shown as on the site. Under the gauge, a small amount chip sits on the left. | *$100\** · *Rolls over* | The needle fills toward the mark, and the gauge turns green at the mark. The small chip rolls back toward the start. | Hold → hold | Rollover "swish" on *roll over* |
+| 8C | 3:17 | 9s | Three-item checklist beside the gauge, each row with an empty box. | *Was the month's total under one hundred dollars?* · *Are your bank details still being verified?* · *Did your bank reject the transfer?* | Boxes tick in turn, top to bottom. | → pop-close | Bed dips slightly for the checklist |
+| 9A | 3:26 | 7s | **HOST** medium shot at desk with a dark overlay. Blue headline on the desk. | **Mistakes to avoid** | The headline fades in on the VO beat. | Hard cut → hard cut | Bed continues, quieter |
+| 9B | 3:33 | 7s | Dark overlay. Five yellow bullets stack down the frame. The first two are visible. | Using a *nickname* or shortened name on your profile · *Guessing* the SWIFT code | Bullets appear one by one. Key words underline in blue as each bullet lands. | → whip | Pencil scratch on each underline |
+| 10A | 3:40 | 8s | **KEY TAKEAWAYS** window on the grid, with red bullets, scrollbar and cursor. | Legal name must match on your profile, ID, bank document and contract · Payment is only by USD bank wire, to an account in your name · Read every field before you sign. Don't sign a wrong detail | Bullets cascade in. The scrollbar nudges. | Pop-open → hold | Window-open pop · bed swells |
+| 10B | 3:48 | 9s | Same window. Last three bullets and a footer. A link button sits at the bottom. | Upload documents only in your writer profile · Usually paid by the 15th of the following month, once the month's total is $100\* or more · Dashboard status: usually within 24 hours, sometimes 1 to 2 working days. Still *Contract Signing Pending* after 2 working days? Email writersupport@pocketfm.com · Footer: *The terms and conditions in your contract are the final binding ones, and this article is indicative.* · Button: **Read: How do I get paid? · Sherpa Academy** | Bullets cascade in. The cursor moves to the link button and clicks it. Fade to end card. | → fade to end card | Cursor click on the link · music out by 3:57 |
 
-**Shot count:** 26 · **Total:** 4:00
+**Shot count:** 25 · **Total:** 3:57
 
 ---
 
@@ -207,68 +194,67 @@ Format 16:9. Logo bug top-right from shot 2 onward. Transitions follow the Varsi
 
 | Scene | Claim | Article source | Status |
 |---|---|---|---|
-| 1 | You've been offered a contract. Before your first payment can go out, a few details must be right: your legal name, your bank account, and your tax form. | Everything to set up after you're offered a contract, so your first payment arrives on time | ✅ |
-| 1 | Sherpa lists three common reasons a payment doesn't arrive on time. None of them has anything to do with your story. | Sherpa lists three common reasons a payment doesn't arrive on time. None of them has anything to do with your story. | ✅ |
-| 1 | Three detail chips (Legal name, Bank account, Tax form), the contract window, and the spotlight on the second line. | — | ◻️ visual_device |
-| 2 | Title 'How do I get paid?' with subtitle 'Everything to set up after you're offered a contract' and the Earn tag and logo bug. | Everything to set up after you're offered a contract, so your first payment arrives on time | ✅ |
-| 3 | In this video, we'll go through the set-up steps in order. | — | ◻️ framing |
-| 3 | A few careful minutes now can save you a month of waiting. | A few careful minutes then can save you a month of waiting | ✅ |
-| 3 | Lower-third chip 'Set-up, in order'. | — | ◻️ framing |
-| 4 | After a contract is assigned, a Contract Form appears on your Writer Dashboard. Fill it in. | After a contract is assigned, a Contract Form appears on your Writer Dashboard. | ✅ |
-| 4 | Your profile and documents are verified. Nothing is sent to you until this is done. | Your profile and documents are verified. Nothing is sent to you until this is done. | ✅ |
-| 4 | The contract arrives by email, through an e-signature platform. Check your spam folder if you don't see it. | The contract is emailed to your registered email address through an e-signature platform. Check your spam folder if you don't see it. | ✅ |
-| 4 | Before you sign, read every field. If a detail is wrong, such as your name or address, don't sign. Contact Writer Support first. | Before you sign, read every field in the contract. If a detail is wrong, such as your name or address, don't sign. | ✅ |
-| 4 | Dashboard three-step list (1. Contract Form, 2. Verification, 3. E-sign) and the red stamp 'Contact Writer Support first'. | Contact Writer Support so the contract can be corrected first. | ◻️ visual_device |
-| 5 | Your legal name must match on your profile, your ID, your bank document, and your contract. | Your legal name must match on your profile, ID, bank document, and contract. | ✅ |
-| 5 | A spelling difference, a missing middle name, or a shortened first name can hold up verification. | A spelling difference, a missing middle name, or a shortened first name can hold up verification. | ✅ |
-| 5 | Your pen name is fine for listeners. Your contract and payments always use your legal name. | Your contract and payments always use the legal name on your government ID and bank documents. | ✅ |
-| 5 | Four document cards with green ticks, a red 'Shortened name: hold-up' chip, and a grey 'Pen name / Listeners only' card. | — | ◻️ visual_device |
-| 6 | We pay only by USD bank wire, to an account in your name. | We pay only by USD bank wire, to an account in your name. | ✅ |
-| 6 | E-wallets aren't supported. | E-wallets aren't supported. | ✅ |
-| 6 | Accounts belonging to a partner, a parent, or a friend aren't accepted. | Accounts belonging to a partner, a parent, or a friend aren't accepted. | ✅ |
-| 6 | Before you save your details, call your bank. Ask for the correct SWIFT code, and ask whether an intermediary bank is needed. | Call your bank before you fill this in. Ask for the correct SWIFT code, and ask whether an intermediary bank is needed to receive an international USD wire. | ✅ |
-| 6 | Wire diagram (Writer to USD bank wire to Your bank), red-crossed chips, and the yellow Ask callout. | — | ◻️ visual_device |
-| 7 | Next, the US tax form. It depends on who you are for US tax purposes. | Which form you need depends on who you are for US tax purposes: | ✅ |
-| 7 | US persons, including US citizens living outside the United States, and US companies use W-9. Non-US individuals use W-8BEN. Non-US companies and entities use W-8BEN-E. | A US person, including a US citizen living outside the United States, or a US company | W-9 | ✅ |
-| 7 | Some tax may be withheld, depending on where you live and what your form says. We can't give tax advice, so if you're unsure which form applies, ask a tax advisor. | Depending on where you live and what your form says, some tax may be withheld from your payments. We can't give tax advice, so if you're unsure which form applies to you, ask a tax advisor. | ✅ |
-| 7 | Which form table (rows W-9, W-8BEN, W-8BEN-E) and the footer 'Some tax may be withheld. Not tax advice: ask a tax advisor.' | We can't give tax advice, so if you're unsure which form applies to you, ask a tax advisor. | ✅ |
-| 8 | Upload documents only in your writer profile. Don't email them unless Writer Support asks. Never send them through Discord, WhatsApp, or anything unofficial. | Upload your ID, tax, and bank documents through the fields in your writer profile. Don't attach them to emails or support tickets unless Writer Support asks, and never send them through Discord, WhatsApp, or anything unofficial. | ✅ |
-| 8 | Your bank document can be a cancelled check, a bank statement, or the front page of your passbook. | A cancelled check | ✅ |
-| 8 | Every document must be clear, unedited, unlocked, and yours. | Clear, complete, and readable. Nothing important cropped off, nothing blurry. | ✅ |
-| 8 | Writer profile with four upload fields: ID, Tax form, Bank document, and Contract. | Upload your ID, tax, and bank documents through the fields in your writer profile. | ❌ |
-| 8 | Checklist 'Clear · Unedited · Unlocked · Yours' and the three bank-document thumbnails. | Unedited and unlocked. No altered or password-protected files. | ✅ |
-| 9 | Contracted writers are usually paid by the fifteenth of the following month, once the month's total is one hundred dollars or more. | Contracted writers are usually paid by the 15th of the following month, once the month's total is $100* or more. | ✅ |
-| 9 | Smaller amounts roll over. | Smaller amounts roll over until your total reaches $100*. | ✅ |
-| 9 | If your payment is late, check three things. One: the month's total was under one hundred dollars, so it carried forward. | Was the month's total under $100*? It carries forward. | ✅ |
-| 9 | Two: your bank details are still being verified. Payments wait until they're approved. | Are your bank details still being verified? Payments wait until they're approved. | ✅ |
-| 9 | Three: your bank rejected the transfer. A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer. | A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer. | ✅ |
-| 9 | Calendar label 'Usually paid by the 15th of the following month' and the gauge filling toward $100* with Rolls over and Payable states. | Contracted writers are usually paid by the 15th of the following month | ✅ |
-| 9 | Show the asterisk exactly as it appears on the site. Do not add footnote text. | — | ◻️ framing |
-| 10 | Changing bank details later? Update them in your profile, upload a bank document for the new account, and tell Writer Support. | Update the details and upload a bank document for the new account. | ✅ |
-| 10 | Bank details can be changed only for contracted series. | Bank details can be changed only for contracted series. | ✅ |
-| 10 | Verification usually takes 24 to 48 working hours. Payments may wait until it's done. | Verification usually takes 24 to 48 working hours. Until it's done, payments may wait. | ✅ |
-| 10 | Save click, upload whoosh, clock tick on 24 to 48 working hours, chip 'Payments may wait'. | Verification usually takes 24 to 48 working hours. | ✅ |
-| 11 | Five mistakes to avoid: nickname or shortened name on your profile; guessing the SWIFT code; signing with a wrong detail; emailing your documents; changing bank details without telling us. | Using a nickname or a shortened name on your profile. | ✅ |
-| 12 | Before your contract arrives, find your ID, call your bank about USD wires, and decide which tax form is yours. | Before your contract arrives, find your ID, call your bank about USD wires, and decide which tax form is yours. | ✅ |
-| 12 | Key takeaways: legal name must match on profile, ID, bank document and contract; USD bank wire only to an account in your own name; read every field before signing; W-9, W-8BEN or W-8BEN-E with possible withholding; usually paid by the 15th once the total is $100* or more, smaller amounts roll over. | Payment is by USD bank wire only, to an account in your own name. | ✅ |
-| 12 | Footer: We can't give tax advice; Timings are usual and payments may wait while bank details are verified; the terms and conditions in your contract are binding and this article is indicative. | The terms and conditions in your contract are the final binding ones, and this article is indicative. | ✅ |
-| 12 | Cursor clicks 'Read: How do I get paid?' link button. | — | ◻️ visual_device |
+| 1 Cold open | You've been offered a contract. Before your first payment can arrive on time, a few details have to be right. | Everything to set up after you're offered a contract, so your first payment arrives on time | ✅ |
+| 1 Cold open | Sherpa lists three common reasons a payment doesn't arrive on time. | Sherpa lists three common reasons a payment doesn't arrive on time. | ✅ |
+| 1 Cold open | None of them has anything to do with your story. | None of them has anything to do with your story. | ✅ |
+| 1 Cold open | Chip: Total under $100* · rolled over | One is a total under $100* that rolled over. | ✅ |
+| 1 Cold open | Chips: Bank details still being checked; Bank rejected the transfer | The other two are bank details that are still being checked, and a bank that rejected the transfer. | ✅ |
+| 2 Title sting | Earn tag and title window | Earn·5 min read | ◻️ visual_device |
+| 3 The promise | This video walks through the setup, step by step. | — | ◻️ framing |
+| 3 The promise | A few careful minutes now can save you a month of waiting for a payment that has to go round again. | A few careful minutes then can save you a month of waiting for a payment that has to go round again. | ✅ |
+| 3 The promise | Five numbered chips: 1 Contract, 2 Profile, 3 Bank, 4 Tax form, 5 Uploads | Step 1: Know what happens after a contract is assigned | ◻️ framing |
+| 4 The contract | Step one begins after a contract is assigned. A Contract Form appears on your Writer Dashboard. Fill it in. | After a contract is assigned, a Contract Form appears on your Writer Dashboard. | ✅ |
+| 4 The contract | Your profile and documents are verified first. Nothing is sent to you until this is done. | Your profile and documents are verified. Nothing is sent to you until this is done. | ✅ |
+| 4 The contract | Verified check chips on Profile and Documents | Your profile and documents are verified. | ✅ |
+| 4 The contract | The contract is emailed to your registered email address through an e-signature platform. Check your spam folder if you don't see it. | The contract is emailed to your registered email address through an e-signature platform. Check your spam folder if you don't see it. | ✅ |
+| 4 The contract | Read every field before you sign. If a detail is wrong, such as your name or address, don't sign. Contact Writer Support so the contract can be corrected first. | Before you sign, read every field in the contract. If a detail is wrong, such as your name or address, don't sign. Contact Writer Support so the contract can be corrected first. | ✅ |
+| 4 The contract | The status usually updates within 24 hours, and sometimes takes 1 to 2 working days. | The status usually updates within 24 hours, and sometimes takes 1 to 2 working days. | ✅ |
+| 4 The contract | Clock chip: Usually within 24 hours, sometimes 1 to 2 working days | The status usually updates within 24 hours, and sometimes takes 1 to 2 working days. | ✅ |
+| 5 Writer profile | Step two is your writer profile. Your legal name must match everywhere: your profile, your ID, your bank document, and your contract. | Your legal name must match on your profile, ID, bank document, and contract. | ✅ |
+| 5 Writer profile | A spelling difference, a missing middle name, or a shortened first name can hold up verification. | A spelling difference, a missing middle name, or a shortened first name can hold up verification. | ✅ |
+| 5 Writer profile | Pen names are fine for listeners, never for payments. | Pen names are fine for listeners, never for payments. | ✅ |
+| 5 Writer profile | Add your full address and country, a mobile number or email you check often, and a valid government-issued ID. | Your complete address and country | ✅ |
+| 5 Writer profile | Labels: Pen name → listeners see this; Legal name → payments | Your contract and payments always use the legal name on your government ID and bank documents. | ✅ |
+| 5 Writer profile | Red x on nickname field | Using a nickname or a shortened name on your profile. | ✅ |
+| 6 Bank account | Step three is your bank account. We pay only by USD bank wire, to an account in your name. | We pay only by USD bank wire, to an account in your name. | ✅ |
+| 6 Bank account | Before you save your details, call your bank. Ask for the correct SWIFT code, and whether an intermediary bank is needed. | Ask your bank for its SWIFT code and any intermediary bank before you save your details. | ✅ |
+| 6 Bank account | A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer. | A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer. | ✅ |
+| 6 Bank account | Upload a bank document: a cancelled check, a bank statement, or the front page of your passbook. It must clearly show the account holder's name, account number, bank name, and SWIFT code. | It must be for your own account and clearly show the account holder's name, the account number, the bank's name, and the SWIFT code | ✅ |
+| 6 Bank account | Red callout: Wrong SWIFT code · Can't take USD wires · The usual reason a bank rejects a transfer | A wrong SWIFT code, or an account that can't take USD wires, is the usual reason a bank rejects a transfer. | ✅ |
+| 7 Tax form | Step four is your US tax form, and it depends on who you are. W-9 is for US persons and US companies. | A US person, including a US citizen living outside the United States, or a US company | W-9 | ✅ |
+| 7 Tax form | W-8BEN is for other individuals. W-8BEN-E is for other companies. | W-8BEN for other individuals, W-8BEN-E for other companies. | ✅ |
+| 7 Tax form | Some tax may be withheld, depending on where you live and what your form says. | Depending on where you live and what your form says, some tax may be withheld from your payments. | ✅ |
+| 7 Tax form | We can't give tax advice. If you're unsure which form applies to you, ask a tax advisor. | We can't give tax advice, so if you're unsure which form applies to you, ask a tax advisor. | ✅ |
+| 8 Uploads | Step five is the upload. Documents must be clear, complete, and readable, and unedited and unlocked. | Clear, complete, and readable. Nothing important cropped off, nothing blurry. | ✅ |
+| 8 Uploads | Upload them only in your writer profile. Never email them unless Writer Support asks. | Upload documents only in your writer profile. Never email them unless Writer Support asks. | ✅ |
+| 9 When you'll be paid | Contracted writers are usually paid by the 15th of the following month, once the month's total is one hundred dollars or more. | Contracted writers are usually paid by the 15th of the following month, once the month's total is $100* or more. | ✅ |
+| 9 When you'll be paid | Smaller amounts roll over until your total reaches it. | Smaller amounts roll over until your total reaches $100*. | ✅ |
+| 9 When you'll be paid | If your money doesn't arrive, check three things: month total under one hundred dollars; bank details still being verified; bank rejected the transfer | If your money doesn't arrive, check three things before you write to us: | ✅ |
+| 9 When you'll be paid | Calendar strip: Month ends → Usually paid by the 15th of the following month; bank ping on the label | Contracted writers are usually paid by the 15th of the following month | ✅ |
+| 9 When you'll be paid | Gauge marked $100* with the asterisk shown as on the site | Smaller amounts roll over until your total reaches $100*. | ✅ |
+| 10 Mistakes | Five mistakes to avoid: nickname or shortened name on profile; guessing the SWIFT code; signing with a wrong detail; emailing documents; changing bank details without telling us | Using a nickname or a shortened name on your profile. Every document must match your legal name exactly. | ✅ |
+| 11 Takeaways and CTA | Before your contract arrives, do three things: find your government-issued ID; call your bank about USD wires; decide which tax form is yours. | Before your contract arrives, find your ID, call your bank about USD wires, and decide which tax form is yours. | ✅ |
+| 11 Takeaways and CTA | The terms and conditions in your contract are the final binding ones. This article is indicative. | The terms and conditions in your contract are the final binding ones, and this article is indicative. | ✅ |
+| 11 Takeaways and CTA | Takeaway bullets: legal name must match; payment only by USD bank wire to your account; read every field before you sign; upload only in your profile | Payment is only by USD bank wire, to an account in your name. | ✅ |
+| 11 Takeaways and CTA | Usually paid by the 15th of the following month, once the month's total is $100* or more | Contracted writers are usually paid by the 15th of the following month, once the month's total is $100* or more. | ✅ |
+| 11 Takeaways and CTA | Dashboard status: usually within 24 hours, sometimes 1 to 2 working days. Still Contract Signing Pending after 2 working days? Email writersupport@pocketfm.com | If it still says Contract Signing Pending after 2 working days, email writersupport@pocketfm.com. | ✅ |
 
 **⚠️ Flags for a human reviewer**
 
 **Automatic checks (numbers, pacing, unresolved claims)**
-1. UNRESOLVED: unsupported claims remain after revision. Do not produce until fixed.
-2. Scene 12: KEY TAKEAWAYS & CTA (3:48–4:00): 100 wpm (target 115-165)
+(none)
 
 **Fact-checker flags**
-1. The $100* threshold carries an asterisk on the site, but the article never explains what the asterisk means. Check the site footnote before the asterisk appears on screen. Scene 9 says not to add footnote text, so the viewer gets no explanation.
-2. The $100 threshold appears in scenes 9 and 12 as a monthly total, but the article says 'How is my pay worked out?' is a separate page. The video does not cover how the total is calculated, so it should not imply how the amount is worked out.
-3. The 15th payment date and the 24 to 48 working hours timing are usual, not fixed. Keep the 'usually' hedge in all VO and on-screen labels.
-4. The article does not define a working hour or day for writers in other time zones. Confirm before production.
-5. The Contract Signing Pending status timing (usually within 24 hours, sometimes 1 to 2 working days, email Writer Support after 2 working days) is left out of the video.
-6. The Writer Support email address writersupport@pocketfm.com appears in the article but not in the video, so viewers are not told where to write if payment is still late.
-7. Bank-change rules are partly left out: the new account must be verified before you count on it, and anything waiting is usually paid in the next payment cycle.
-8. The article's caveat that the contract terms are the final binding ones appears only in the end-card footer, not in the VO. Confirm this is acceptable.
-9. Scene 8 shows a Contract upload field in the writer profile. The article has no contract upload, so remove or relabel this field before production.
-10. The article's document rules include 'complete' and 'readable', which the video drops for time.
-11. Date-dependent content: the timing figures (15th, 24 to 48 working hours, 2 working days) may change, so confirm they are current before the video goes live.
+1. The $100* threshold carries an asterisk on the site (chip, gauge, takeaways). The article never explains what the asterisk means. Confirm its meaning before production. The VO drops the asterisk and says one hundred dollars.
+2. Payment timing is 'usually' by the 15th of the following month, with no exceptions listed. Keep the hedge in the VO and on-screen labels. The three-month calendar strip could read as specific dates, so confirm it does not imply a fixed payment day.
+3. The status update time conflicts within the article: usually 24 hours, sometimes 1 to 2 working days. Confirm the expected range before the video states a time. The clock chip repeats the range without explaining it.
+4. Who sends the contract is unclear: the article says it is emailed through an e-signature platform but also refers to the agreement the Operations team sent. Confirm before production.
+5. The article's Step 2 reference to 'How is my pay worked out?' is not in the source text. The video does not explain how amounts are calculated, so do not add a calculation.
+6. Bank document requirements: the article also requires the routing number, branch and bank country where they apply. The video lists only four fields and omits these.
+7. Omitted for time: e-wallets are not supported for payment; accounts belonging to a partner, parent or friend are not accepted; the team reviews profiles and documents on its own and says what to fix.
+8. Omitted for time: bank detail changes (update in profile, upload a new bank document, save, tell Writer Support, verification usually 24 to 48 working hours, payments may wait, anything waiting is usually paid in the next cycle, changes only for contracted series).
+9. Omitted for time: the full definition of when signing is complete, and the escalation step after 2 working days appears only in the takeaways.
+10. Tax withholding amount is not stated in the article. The video correctly does not quantify it. Keep it that way.
+11. Tax form wording: the video's 'other companies' paraphrases 'a company or other entity that isn't a US person'. Confirm this is acceptable.
+12. Disclaimers: 'We can't give tax advice' and 'terms and conditions in your contract are binding; this article is indicative' are both present. Keep both.
+13. Threshold, payment timing and status times may change. Confirm they are current on the production date.

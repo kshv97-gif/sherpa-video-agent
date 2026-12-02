@@ -231,8 +231,8 @@ def _call(system: str, user: str, step: str, effort: str, response_format: dict 
 
 
 def generate(system: str, user: str, step: str, effort: str = "high") -> str:
-    """Long-form markdown generation."""
-    return _call(system, user, step, effort)
+    """Long-form markdown generation. Reasoning counts toward max_tokens on OpenRouter, so leave room."""
+    return _call(system, user, step, effort, max_tokens=64000)
 
 
 def _strict(schema: dict) -> dict:
@@ -310,6 +310,8 @@ def _schemas():
         mistakes_to_avoid: list[Quoted]
         caveats_and_disclaimers: list[Quoted]
         opening_vignette: str      # "" if none
+        top_items_list: str               # craft bucket: the ONE article list the picks come from, named as the article names it
+        top_items_list_size: int          # how many items that list has in the article
         top_items_for_video: list[str]    # craft bucket: the 3-4 chosen; else all key points
         left_for_article: list[str]       # craft bucket: the rest
         uncertainties: list[str]          # anything ambiguous / conflicting / unexplained
@@ -378,6 +380,20 @@ def revise(a: Article, bucket: str, script: str, fc) -> str:
             f"<unsupported>\n{json.dumps([c.model_dump() for c in bad], indent=1)}\n</unsupported>\n\n"
             f"<article>\n{a.text}\n</article>\n\n<screenplay>\n{script}\n</screenplay>")
     return generate(_prompt("screenplay.md") + "\n\n" + _style(bucket), user, "revise")
+
+
+WORDNUM = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9, "ten": 10}
+
+
+def numbering(script: str) -> list[str]:
+    """Spoken 'Number one/two/...' in the VO must run 1..N with no gaps or repeats."""
+    vo = " ".join(l[2:] for l in script.splitlines() if l.startswith("> "))
+    said = [WORDNUM.get(w.lower(), int(w) if w.isdigit() else 0)
+            for w in re.findall(r"\bNumber (\w+)\b", vo)]
+    said = [n for n in said if n]
+    if said and said != list(range(1, len(said) + 1)):
+        return [f"Spoken point numbers run {said}; they should run 1 to {len(said)} in order"]
+    return []
 
 
 def pacing(script: str) -> list[str]:
@@ -464,14 +480,16 @@ def run(url: str, offline: bool = False) -> Path | None:
     ex = extract(a, bucket)
     script = screenplay(a, bucket, ex)
     fc = factcheck(a, script, ex)
-    if not fc.passed or any(c.verdict == "unsupported" for c in fc.claims):
-        print("  unsupported claims found; revising once", file=sys.stderr)
+    for attempt in (1, 2):   # up to two repair passes
+        if fc.passed and not any(c.verdict == "unsupported" for c in fc.claims):
+            break
+        print(f"  unsupported claims found; revision {attempt} of 2", file=sys.stderr)
         script = revise(a, bucket, script, fc)
         fc = factcheck(a, script, ex)
     board = storyboard(a, bucket, script)
-    auto = number_check(a, script + board) + pacing(script)
+    auto = number_check(a, script + board) + numbering(script) + pacing(script)
     if any(c.verdict == "unsupported" for c in fc.claims):
-        auto.insert(0, "UNRESOLVED: unsupported claims remain after revision. Do not produce until fixed.")
+        auto.insert(0, "UNRESOLVED: unsupported claims remain after two revisions. Do not produce until fixed.")
     OUT.mkdir(exist_ok=True)
     path = OUT / f"{bucket}_{a.slug}.md"
     path.write_text(render(a, bucket, ex, script, board, fc, auto))
