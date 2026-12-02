@@ -415,7 +415,8 @@ def pacing(script: str) -> list[str]:
 # ---------------------------------------------------------------- 8. write
 
 def render(a: Article, bucket: str, ex, script: str, board: str, fc, auto_flags: list[str]) -> str:
-    rows = "\n".join(f"| {c.scene} | {c.claim} | {c.source_quote or '—'} | "
+    cell = lambda x: x.replace("|", "\\|").replace("\n", " ")   # a pipe inside a quote must not split the table
+    rows = "\n".join(f"| {cell(c.scene)} | {cell(c.claim)} | {cell(c.source_quote) or '—'} | "
                      f"{'✅' if c.verdict == 'supported' else '◻️ ' + c.verdict if c.verdict in ('framing', 'visual_device') else '❌'} |"
                      for c in fc.claims)
     num = lambda xs: "\n".join(f"{i}. {x}" for i, x in enumerate(xs, 1)) or "(none)"
