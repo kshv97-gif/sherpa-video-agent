@@ -36,3 +36,13 @@ Everything you write is read by people who may be new to video and may read Engl
 - **Spoken lines:** short sentences, one idea each, everyday words. Explain any term the first time you say it, the way the article does.
 - **Notes for the team (music, sound, visuals):** no film or animation jargon. Say "the presenter", "a computer-style window", "slides in", "the next shot starts", "music gets quieter". Don't say "A-roll", "B-roll", "bed", "sting", "duck", "whip-pan", "pop-open" or "lower third".
 - Keep each note to one or two sentences.
+
+## Make the numbers easy to follow
+
+Viewers hear the script once. They can't scroll back, so every number must be clear the first time.
+- **Say what each number is for.** Before or right after a number, say whether it is something you must do (a target), something you get (a payment), or a date. Never list targets and payments together without saying which is which.
+- **Walk through a table one row at a time.** If the article has a table (targets by month, steps, tiers), explain one row fully first: "In Month 1, you need three things: …. Do all three, and we pay you $200." Then say how the other rows change: "The listening-hours target goes up each month: 300 in Month 2, 450 in Month 3, 600 in Month 4. The payment stays $200." Show the same table on screen.
+- **Never let a list of numbers sound like payout levels** unless the article says they are.
+- **One number per sentence where you can,** and at most about 15 words per sentence.
+- **No asterisks or symbols in spoken lines.** Write "$200", not "$200*". The asterisk belongs only in on-screen text, exactly as the site shows it.
+- **Use the article's own example when it has one** ("Quick example: …"), and say it is an example.

@@ -10,190 +10,173 @@
 
 ## 1. Article breakdown
 
-**Core idea.** Pocket FM offers two contracts. Gold opens to any story that reaches 50,000 words and adds bonuses in the first four months, while Platinum is invite-only and based on listener retention. Both pay a share of Net Revenue, and each story can have only one contract.
+**Core idea.** Pocket FM offers two contracts: Gold, open once your story passes 50,000 words, and Platinum, which is invite-only. Both pay a share of Net Revenue, and Gold adds bonuses in your first four months.
 
 **Key points**
 1. Pocket FM offers two contracts, Gold and Platinum.
-2. Gold is open to all once a story reaches 50,000 words.
-3. Platinum is invite-only and offered to the top 1% of stories listeners.
+2. Gold is open to all writers once their story reaches 50,000 words; the writer applies.
+3. Platinum is invite-only and is offered to the top 1% of stories listeners.
 4. Both contracts pay a share of what the story earns, and Gold adds monthly bonuses in the first four months.
-5. Gold monthly bonus: for each of the first four months, hit all three targets to receive $200 a month.
-6. Gold signing bonus of $100 once, for hitting Month 1's word and publishing-day targets; listening hours do not count for it.
-7. Gold completion bonus of $200 once, for finishing the story after Month 4 with every plot thread tied up.
-8. Up to $900 in bonuses in the first four months, from the monthly and signing bonuses; the completion bonus comes on top.
-9. Gold pays 30% of Net Revenue, and this continues after the bonus months end.
-10. Net Revenue is what the story earns after costs of producing, distributing, and marketing it, plus any taxes.
-11. Platinum invitations go to stories with the strongest listener retention; 200,000 words is a factor that improves odds, not a threshold.
-12. Platinum pays 30% of Net Revenue from the story and from works you actively help create, 30% from short-form video series based on the story, and 10% from works you do not actively help create.
+5. Gold monthly bonus: for each of the first four months, hit all three targets (words published, days published, listening hours) and Pocket FM pays $200 a month.
+6. Gold signing bonus: hit Month 1's word and publishing-day targets for a one-time $100, with listening hours not counting.
+7. Gold completion bonus: finish the story after Month 4 with every plot thread tied up for a one-time $200.
+8. Gold revenue share: 30% of the Net Revenue the story earns, continuing after the bonus months end.
+9. Net Revenue is what the story earns on Pocket FM after production, distribution and marketing costs, plus any taxes, are taken out.
+10. Platinum earns 30% of Net Revenue from the story and from works based on it that the writer actively helps create.
+11. Platinum earns 30% of Net Revenue from short-form video series based on the story.
+12. Platinum earns 10% of Net Revenue from works based on the story that the writer does not actively help create.
 13. Platinum also comes with new-novel and daily-upload bonuses.
 14. Each story can have only one contract, so signing one closes the other.
-15. Revenue share is paid monthly: Gold earnings reports arrive by the 15th of the next month, and Platinum reports in the first week of the next month.
-16. Money reaches the bank account within the first 15 business days of the next month, and some tax may be withheld depending on location.
-17. Contracted stories that keep publishing may get an extra marketing push, plus access to account managers or editors to help improve the show.
-18. Writers keep the copyright, and Pocket FM gets an exclusive license making it the only home for the story.
-19. Pocket FM's exclusive license covers text, audio, video, and translations everywhere in the world, so the story cannot be posted, sold, or licensed elsewhere.
+15. Pocket FM pays revenue share monthly: Gold earnings reports arrive by the 15th of the next month and Platinum reports in the first week; money reaches the bank within 15 business days of the next month.
+16. Writers keep the copyright, and Pocket FM takes an exclusive license to the story across formats and worldwide.
+17. The exclusive license makes Pocket FM the only home for the story in text, audio, video and translations everywhere in the world, so writers should not post, sell or license it elsewhere.
+18. Contracted stories that keep publishing may get extra marketing push and access to account managers or editors.
 
 **Examples in the article**
-- Worked revenue-share example: if the story's Net Revenue for a month is $100, the writer's share at 30% is $30 before any tax withholding. The article labels this a quick example.
-- Gold bonus targets table, showing month-by-month word, publishing-day and listening-hour targets, with the article's own note that 60,000 words a month is about 2,000 words a day.
-- The article gives an illustrative example of Platinum's audio-adaptation work counting toward the 30% share.
+- Quick example of revenue share: if the story's Net Revenue for a month is $100, the writer keeps $30 before any tax withholding. The article labels this a quick example.
+- Month-by-month Gold bonus targets table: listening hours rise from 150 in Month 1 to 600 in Month 4, with 60,000 words and 28+ publishing days each month.
 
 
 ---
 
 ## 2. Screenplay
 
-> Tags: **VO** = voiceover over graphics. **HOST/VO** = on-camera presenter, or VO if production goes voice-only.
+### SCENE 1: HOOK (0:00–0:10)
+**VO:**
+> You've written the chapters. Listeners can't stop playing your story. So how do you earn on Pocket FM?
 
-### SCENE 1: COLD OPEN (0:00–0:11)
-**HOST/VO:**
-> You've written the chapters. Listeners can't stop playing your story. Now comes the million dollar question: how do you earn on Pocket FM?
+**BGM:** Soft, light music starts at 0:00.
+**SFX:** A page-turn sound on "chapters". A soft chime on "playing".
+**Visual notes:** Stacked chapter pages appear in a computer-style window. A phone shows an episode playing. Bars in a retro window rise slowly, with no numbers shown.
 
-**BGM:** Soft lo-fi bed fades in from 0:00, light and curious.
-**SFX:** Page-turn tick on "chapters". Soft "ding" on "million dollar question".
-**Visual notes:** A flat 2D writer character with thick outlines sits at a desk stacked with chapter pages. A headphone-wearing listener icon appears beside a play button. A retro window types out *How do you earn on Pocket FM?* word by word.
-
-### SCENE 2: TITLE STING (0:11–0:15)
+### SCENE 2: TITLE CARD (0:10–0:15)
 **VO:** *(none)*
-**BGM:** 2-second sting, then the bed resumes at lower volume.
-**SFX:** Window-open pop.
-**Visual notes:** Title window *How do I earn on Pocket FM?* with an Earn tag, three yellow dots, and a black dotted drop shadow. Sherpa Academy logo bug top-right for the rest of the video.
 
-### SCENE 3: THE SHORT ANSWER (0:15–0:23)
-**HOST/VO:**
-> Pocket FM offers two contracts: Gold and Platinum. Both pay you a share of what your story earns.
+**BGM:** A short music cue plays, then the soft music continues at a lower volume.
+**SFX:** A window-open pop.
+**Visual notes:** Title window reads "How do I earn on Pocket FM?" with an Earn tag, three yellow dots, and a dotted shadow. The Sherpa Academy logo stays in the top-right corner for the rest of the video.
 
-**BGM:** Bed continues.
-**SFX:** Soft tick as "Gold" and "Platinum" appear.
-**Visual notes:** Host medium shot, or a VO card on graph paper. Two yellow-outlined chips slide in side by side: **Gold** and **Platinum**. A small chip underneath reads *Share of what your story earns*.
+### SCENE 3: TWO CONTRACTS (0:15–0:39)
+**VO:**
+> We offer two contracts: Gold and Platinum.
+> Gold is open to all once your story reaches 50,000 words. You apply.
+> Platinum is invite-only. We offer it to the top 1% of stories listeners.
+> Both pay you a share of what your story earns. Gold adds monthly bonuses in your first four months.
 
-### SCENE 4: TWO CONTRACTS (0:23–0:40)
-**HOST/VO:**
-> Gold is open to all once your story reaches 50,000 words. You apply once you've crossed that mark.
-> Platinum is invite-only. We offer it to the top 1%* of stories listeners. We invite stories with the strongest listener retention.
+**BGM:** Soft music continues.
+**SFX:** A tick as each contract name appears. A soft chime on "50,000 words".
+**Visual notes:** Two cards side by side in a retro window, labelled *Gold* and *Platinum*. Gold shows *Apply at 50,000 words*. Platinum shows *Invite only*, with a yellow dot beside it. Both cards show *Share of what your story earns*. A small label under Gold reads *Monthly bonuses, first 4 months*.
 
-**BGM:** Bed continues.
-**SFX:** Window pop for the comparison table. Typing tick as each row fills in.
-**Visual notes:** A Varsity-style table window with three rows and two columns, Gold and Platinum:
-- *How you get it:* Gold: "You apply after crossing 50,000 words on your story". Platinum: "We invite you".
-- *Bonuses:* Gold: "Up to $900* in your first four months, plus a $200* completion bonus, with more possible after that". Platinum: "New-novel + daily-upload bonuses".
-- *Revenue share:* Gold: "30%* of Net Revenue". Platinum: "30%* of Net Revenue (10%* in some cases)".
+### SCENE 4: GOLD MONTHLY BONUS (0:39–1:17)
+**VO:**
+> On Gold, for each of your first four months, hit all three targets. We pay you $200 a month.
+> In Month 1, you need 60,000 words, 28 or more publishing days, and 150 hours. Hours are what listeners spend on your story that month. Hit all three, and we pay $200.
+> Words and days stay the same each month. The listening hours go up: 300 in Month 2, 450 in Month 3, and 600 in Month 4.
 
-The Gold column gets a blue highlight on the first line. The Platinum column gets a yellow highlight on "invite-only". The "1%*" chip sits beside Platinum with the asterisk shown exactly as on the site.
+**BGM:** Music gets a little quieter under the numbers.
+**SFX:** A typing tick as each number appears. A soft ding on "$200".
+**Visual notes:** A table window titled *Gold monthly bonus*. Column headers read Month 1 to Month 4. Rows fill in one at a time: *Words you publish: 60,000\** (repeated in each month), *Days you publish: 28+*, *Hours listeners spend on your story that month: 150, then 300, 450, 600*, and *We pay you: $200\** each month. Month 1 is highlighted first, then the other columns light up as the VO reaches them.
 
-### SCENE 5: GOLD BONUSES (0:40–1:35)
-**HOST/VO:**
-> Gold adds monthly bonuses in your first four months. For each of those months, hit all three targets and we pay you $200* a month. The three targets: 60,000 words* a month, publishing on 28 or more days, and listeners spending 150, 300, 450, then 600 hours on your story that month.
-> Signing bonus: $100* once, for hitting Month 1's word and publishing-day targets. Listening hours don't count for that one.
-> Completion bonus: $200* once, when you finish your story after Month 4, with every plot thread tied up.
-> Add up the monthly and signing bonuses, and you can earn up to $900* in your first four months. The completion bonus comes on top.
+### SCENE 5: EXTRA BONUSES (1:17–1:47)
+**VO:**
+> There are two extra bonuses. The signing bonus is $100. Hit Month 1's word and publishing-day targets, and we pay $100, once. Listening hours don't count for this one.
+> The completion bonus is $200. Finish your story after Month 4, with every plot thread tied up, and we pay $200, once.
+> Add up the monthly and signing bonuses, and you can earn up to $900 in your first four months.
 
-**BGM:** Bed drops slightly so the numbers carry.
-**SFX:** Typing tick for each row of the table. Soft "ding" when the *$200\** chip lands. A second "ding" on *Up to $900\**. A small "plus" pop for the completion bonus.
-**Visual notes:** A table window titled *Gold: your first four months*. Four columns (Month 1 to Month 4) and four rows, typed in one by one:
-- *Words you publish:* 60,000* in each column
-- *Days you publish:* 28+ in each column
-- *Hours listeners spend that month:* 150 / 300 / 450 / 600
-- *We pay you:* $200* in each column
+**BGM:** Music lifts a little on the completion bonus.
+**SFX:** A "plus" pop for each bonus chip. A bigger ding on "$900".
+**Visual notes:** Two chips appear. One reads *Signing bonus: $100\*, once*, with a sub-label *Month 1 word and publishing-day targets*. The other reads *Completion bonus: $200\*, once*, with a sub-label *Finish after Month 4, all plot threads tied up*. A sum line adds *4 × $200\** and *$100\** and lands on *Up to $900\** in a blue chip.
 
-When all targets are hit, the row turns green with a checkmark. Two side chips follow: *Signing bonus $100\** and *Completion bonus $200\**. A chip below the table reads *Up to $900\** in blue, with the word "up to" kept on screen. The completion chip sits outside the total, showing it comes on top. The "Good to know" line is kept for the last scene.
-
-### SCENE 6: GOLD REVENUE SHARE (1:35–2:04)
-**HOST/VO:**
-> Gold also gives you 30% of Net Revenue, and it keeps going after the bonus months end. Net Revenue is what your story earns after we take out the costs of producing, distributing, and marketing it, plus any taxes.
+### SCENE 6: YOUR SHARE (1:47–2:20)
+**VO:**
+> Both contracts pay a share of Net Revenue. On Gold, that share is 30%, and it keeps going after the bonus months end.
+> Net Revenue is what your story earns on Pocket FM, after we take out the costs of producing, distributing, and marketing it. Then any taxes come out too.
 > Quick example: if your story's Net Revenue for a month is $100, $30 of it is yours, before any tax withholding.
 
-**BGM:** Bed continues.
-**SFX:** Soft whoosh as the bar appears. "Ding" on *$30*.
-**Visual notes:** A simple vertical bar in a retro window. The bar is labelled *Net Revenue*, with a small note beside it reading *after we take out the costs of producing, distributing, and marketing it, plus any taxes*. The bar is blue. A yellow bracket marks *30%\** of the whole bar. A worked-example strip below reads *Quick example*: **$100\*** Net Revenue, then **$30\*** yours, with a small note *before any tax withholding*. The asterisks show exactly as on the site.
+**BGM:** Soft music continues.
+**SFX:** A downward swoosh as each cost chip slides in before the Net Revenue bar. A ding on "$30".
+**Visual notes:** Four small red chips sit in a row at the left of a retro window, labelled *Production costs*, *Distribution costs*, *Marketing costs*, and *Taxes*, with a note *Taken out first*. An arrow moves from the chips to a tall blue bar labelled *Net Revenue*. A yellow bracket marks *30%\** across the whole bar. A label at the bottom reads *Quick example*. The bar shows *Net Revenue: $100\**, with a green arrow to *Your share: $30\** and a small note *before any tax withholding*.
 
-### SCENE 7: PLATINUM (2:04–2:46)
-**HOST/VO:**
-> On Platinum, you earn 30% of Net Revenue from your story, and from works based on it that you actively help create. You also earn 30% from short-form video series based on your story. In some cases, 10% of Net Revenue comes from works based on your story that you don't actively help create.
-> Platinum also comes with new-novel and daily-upload bonuses.
-> Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for.
-> Each story can have only one contract, so signing one closes the other.
+### SCENE 7: PLATINUM (2:20–2:54)
+**VO:**
+> Platinum is invite-only. We invite stories with the strongest listener retention.
+> On Platinum, you earn 30% of Net Revenue from your story, and from works based on it that you actively help create. You also earn 30% of Net Revenue from short-form video series based on your story. In some cases, you earn 10% of Net Revenue from works based on your story that you don't actively help create.
+> Platinum also comes with new-novel and daily-upload bonuses. Each story can have only one contract, so signing one closes the other.
 
-**BGM:** Bed lifts a touch for the Platinum section, then eases back.
-**SFX:** Three small pops as each share chip lands. A soft "click" on *one contract*, with a lock-close sound.
-**Visual notes:** A three-row Platinum window with a yellow bullet on each row:
-- *30%\** from your story and works you actively help create
-- *30%\** from short-form video series based on your story
-- *10%\** in some cases: works based on your story that you don't actively help create (the chip carries the words "in some cases")
+**BGM:** Music stays soft.
+**SFX:** A pop for each share chip. A soft lock click on "one contract".
+**Visual notes:** A *Platinum* title tag sits above three chips in a retro window. The first reads *30%\** with the sub-label *Your story, and works you actively help create*. The second reads *30%\* of Net Revenue* with *Short-form video series based on your story*. The third reads *10%\** with *In some cases: works you don't actively help create*. A small lock icon sits beside *One contract per story*. A line at the bottom reads *New-novel and daily-upload bonuses*.
 
-A small side card reads *New-novel + daily-upload bonuses*, with no amounts shown. A milestone chip reads *200,000 words: a reminder that improves your odds, not a threshold*. A padlock icon with *One contract per story* closes off the scene.
+### SCENE 8: WHEN YOU GET PAID (2:54–3:21)
+**VO:**
+> You get paid every month. Gold: we send your earnings report by the 15th of the next month. Platinum: in the first week of the next month. The money reaches your bank account within the first 15 business days of the next month. Depending on where you live, some tax may be withheld.
 
-### SCENE 8: WHEN YOU GET PAID (2:46–3:11)
-**HOST/VO:**
-> Your revenue share is paid every month. Gold earnings reports arrive by the 15th of the next month. Platinum reports arrive in the first week of the next month. The money reaches your bank account within the first 15 business days of the next month. Depending on where you live, some tax may be withheld.
+**BGM:** Music continues.
+**SFX:** A calendar page-flip on "every month". A bank notification ping on "bank account".
+**Visual notes:** A calendar strip runs across three months with the arrow sequence *Month ends → Earnings report → Money reaches your bank*. Chips sit under the strip: *Gold: by the 15th of the next month*, *Platinum: in the first week of the next month*, and *Within the first 15 business days of the next month*. A small note reads *Some tax may be withheld, depending on where you live*.
 
-**BGM:** Bed back to normal.
-**SFX:** Calendar page-flip on each date. Bank transfer ping on "bank account".
-**Visual notes:** A calendar strip across three months, with a timeline reading *Month ends → Report → Paid*. Two chips sit on the timeline: *Gold: by the 15th of the next month* and *Platinum: in the first week of the next month*. The bank ping lands on a chip reading *Within the first 15 business days of the next month*. A small note reads *Depending on where you live, some tax may be withheld*, with the words "some tax may be withheld" kept on screen.
+### SCENE 9: WHAT'S YOURS (3:21–3:45)
+**VO:**
+> You keep the copyright. The story is yours, always. But we get an exclusive license. Once you sign, Pocket FM is the only home for your story: text, audio, video, and translations, everywhere in the world. So please don't post, sell, or license it anywhere else. Read your agreement before you sign.
 
-### SCENE 9: BEFORE YOU SIGN (3:11–3:45)
-**HOST/VO:**
-> You keep the copyright. The story is yours, always. Pocket FM gets an exclusive license. Once you sign, it becomes the only home for your story: text, audio, video, and translations, everywhere in the world. Your agreement has the full details, so read it before you sign.
-> Good to know: 60,000 words a month is about 2,000 words a day. It's a steady pace, so make sure it fits your life before you sign.
-
-**BGM:** Bed continues, slightly warmer.
-**SFX:** Soft "stamp" on *copyright*. A lock-close on *only home*. A tick on the pace figures.
-**Visual notes:** Two cards in a retro window, side by side.
-- Left card, *What's yours*: a key glyph with the line *You keep the copyright*.
-- Right card, *What we get*: a padlock glyph with the line *Exclusive license: the only home for your story*. Below it, four small chips read *Text · Audio · Video · Translations*, with the chip *Everywhere in the world*.
-
-A banner along the bottom reads *Read your agreement before you sign*. The pace line appears last as a small chip: *60,000 words\* a month is about 2,000 words a day\**, with the asterisks shown exactly as on the site.
+**BGM:** Music gets a little quieter.
+**SFX:** A key-turn click on "copyright". A soft ding on "read your agreement".
+**Visual notes:** Two windows sit side by side. The left one reads *You keep the copyright* with a key icon. The right one reads *Exclusive license* with a globe. Four chips sit under the globe: *Text, Audio, Video, Translations*. A red strike-through crosses out *Post, sell, or license elsewhere*.
 
 ### SCENE 10: KEY TAKEAWAYS & CTA (3:45–4:00)
-**HOST/VO:**
-> Two contracts: Gold and Platinum. Both pay a share of your story's earnings. These are amounts you can earn, not amounts we promise.
+**VO:**
+> These are amounts you can earn, not amounts we promise. Read your contract before you sign.
 
-**BGM:** Bed swells and resolves. Music out by 4:00.
-**SFX:** Window-open pop. Cursor click on the link.
-**Visual notes:** A **KEY TAKEAWAYS** window with red bullets, scrollbar and cursor:
-- Gold opens to all once your story reaches 50,000 words. Platinum is invite-only (top 1%*)
-- Gold: up to $900* in your first four months, plus a $200* completion bonus, with more possible after that
-- Gold pays 30%* of Net Revenue, and it keeps going after the bonus months end
-- Platinum pays 30%* and 10%* (in some cases) of Net Revenue
-- Each story can have only one contract
-- Gold earnings reports arrive by the 15th of the next month. Platinum in the first week. Money reaches your bank account within the first 15 business days of the next month
+**BGM:** Music swells gently, then ends at 4:00.
+**SFX:** A window-open pop. A cursor click on the link.
+**Visual notes:** A **KEY TAKEAWAYS** window with red bullets, a scrollbar, and a cursor. Bullets:
+- Gold opens once your story reaches 50,000 words. You apply.
+- Platinum: invite-only, for the top 1%\* of stories listeners. Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for.
+- Gold: $200\* a month in your first four months, when all three targets are hit
+- Up to $900\* in bonuses in your first four months, plus a $200\* completion bonus
+- Share of Net Revenue: 30%\* (Platinum: 10%\* in some cases)
+- Paid monthly. Some tax may be withheld, depending on where you live.
+- You keep the copyright. Pocket FM gets an exclusive license.
 
-Footer, in small type: *"These are amounts you can earn, not amounts we promise. What you actually earn depends on how listeners respond to your story."* Below it: *"The terms and conditions in your contract are the final binding ones, and this article is indicative."* The cursor clicks a link button: **Read: How do I earn on Pocket FM? · Sherpa Academy**.
+Footer lines:
+*"These are amounts you can earn, not amounts we promise. What you actually earn depends on how listeners respond to your story."*
+*"The terms and conditions in your contract are the final binding ones, and this article is indicative."*
+*"60,000 words* a month is a steady pace. Make sure it fits your life before you sign."*
+*"Latest figures: the Earn page in Sherpa."*
+
+The cursor clicks a link button: **Read: How do I earn on Pocket FM? · Sherpa Academy**.
 
 ---
 
 ## 3. Storyboard
 
-Format 16:9. Logo bug top-right from shot 2 onward. Windows pop open and close, host and graphics are separated by hard cuts, graphic scenes are joined by whip-pans, and the video ends on a fade.
+21 shots · 4:00 total · widescreen, 16:9. Computer-style windows and the Sherpa Academy logo (top-right) repeat in every shot. The logo stays on screen from 0:10 to the end.
 
-| Shot | Time | Dur | Frame (what we see) | On-screen text | Motion | Transition in → out | Audio |
-|---|---|---|---|---|---|---|---|
-| 1A | 0:00 | 6s | Light-blue grid. A flat 2D writer with thick outlines sits at a desk stacked with chapter pages. A headphone-wearing listener icon sits beside a play button. | — | The writer's pages shuffle. The listener icon fades in beside the play button. | Fade from black → cut | Lo-fi bed fades in · page-turn tick on "chapters" |
-| 1B | 0:06 | 5s | Retro window centre-frame on the grid, with the writer and listener icon pushed to the edges. | *How do you earn on Pocket FM?* | Typewriter reveal, word by word. | Cut → cut | Soft "ding" on "million dollar question" |
-| 2 | 0:11 | 4s | Title window centre with an Earn tag, three yellow dots, and a black dotted drop shadow. Sherpa Academy logo bug top-right. | *How do I earn on Pocket FM?* · tag *Earn* | Window pops open with a slight overshoot. | Pop-open → whip | 2-second sting, then bed resumes lower · window-open pop |
-| 3A | 0:15 | 8s | **HOST/VO** medium shot at desk, or a VO card on graph paper. Two yellow-outlined chips sit side by side, with a small chip underneath. | Chips: *Gold* · *Platinum* · small chip: *Share of what your story earns* | Chips slide in side by side. The small chip fades in last. | Hard cut → whip | Bed continues · soft tick as "Gold" and "Platinum" appear |
-| 4A | 0:23 | 9s | Varsity-style table window (blue bar, dotted shadow) on the grid. Three rows, two columns headed *Gold* and *Platinum*. The row label *How you get it* is visible. Gold column has a blue highlight on its first line. | *How you get it* · Gold: *You apply after crossing 50,000 words on your story* · Platinum: *We invite you* | Window pops open. Rows type in one by one. The blue highlight sweeps across the Gold first line. | Pop-open → hold | Bed continues · window pop · typing tick per row |
-| 4B | 0:32 | 8s | Same table window. The *Bonuses* and *Revenue share* rows are filled in. A *1%\** chip sits beside the Platinum column. A yellow highlight sits on *invite-only*. | *Bonuses* · Gold: *Up to $900\* in your first four months, plus a $200\* completion bonus, with more possible after that* · Platinum: *New-novel + daily-upload bonuses* · *Revenue share* · Gold: *30%\* of Net Revenue* · Platinum: *30%\* of Net Revenue (10%\* in some cases)* · chip: *1%\** | Rows type in. The yellow highlight draws under *invite-only*. The *1%\** chip pops beside Platinum. | → whip | Typing tick per row |
-| 5A | 0:40 | 12s | **HOST/VO** line on monthly bonuses, then a retro window pops with a table titled *Gold: your first four months*. Four columns, with row labels down the left. | *Gold: your first four months* · *Month 1* · *Month 2* · *Month 3* · *Month 4* | Host/VO runs over the window opening. Column headers slide in. | Hard cut → pop-open | Bed drops slightly so the numbers carry |
-| 5B | 0:52 | 12s | Same table. Four rows fill in across the four columns. | *Words you publish:* 60,000\* · *Days you publish:* 28+ · *Hours listeners spend that month:* 150 / 300 / 450 / 600 · *We pay you:* $200\* | Row-by-row typewriter. When all targets are hit in a column, that column's row turns green with a checkmark. The $200\* chip lands with a pop. | — | Typing tick per row · soft "ding" when *$200\** lands |
-| 5C | 1:04 | 10s | Same table, with two side chips to the right of the table. | *Signing bonus $100\** · *Completion bonus $200\** | Side chips slide in one at a time. | — | Small "plus" pop for the completion bonus |
-| 5D | 1:14 | 11s | Same table. A blue chip sits below the table. | *Up to $900\** | Chip slides up under the table and pops. | — | Second "ding" on *Up to $900\** |
-| 5E | 1:25 | 10s | Same table. The *Completion bonus $200\** chip is placed outside the total chip, with a small gap between them. | *Completion bonus $200\** · *Up to $900\** | The completion chip moves outside the total and holds there. | → whip | Bed continues |
-| 6A | 1:35 | 14s | **HOST/VO** framing. A simple vertical blue bar sits in a retro window, labelled *Net Revenue*. A note sits beside the bar. | *Net Revenue* · *after we take out the costs of producing, distributing, and marketing it, plus any taxes* | The bar rises from the baseline. The note fades in beside it. | Whip → hold | Soft whoosh as the bar appears · bed continues |
-| 6B | 1:49 | 15s | Same window. A yellow bracket marks the whole bar. Below the bar, a worked-example strip labelled *Quick example*. | *30%\** · *Quick example* · *$100\** Net Revenue · *$30\** · *before any tax withholding* | The bracket draws down the bar. The strip slides in, with $100\* first and then $30\*. | → pop-close | "Ding" on *$30\** |
-| 7A | 2:04 | 12s | Platinum window with three rows, each with a yellow bullet. Row 1 is visible. | *30%\** · *from your story and works you actively help create* | Window pops open. Row 1 slides in with a small pop. | Pop-open → hold | Bed lifts a touch for Platinum · three small pops, one per share chip |
-| 7B | 2:16 | 10s | Same window. Rows 2 and 3 fill in. | Row 2: *30%\** · *from short-form video series based on your story* · Row 3: *10%\** · chip *in some cases* · *works based on your story that you don't actively help create* | Rows slide in, one after the other. The *in some cases* chip sits beside *10%\**. | — | Pops as each share chip lands |
-| 7C | 2:26 | 10s | Small side card beside the Platinum window. A milestone chip sits below it. | Side card: *New-novel + daily-upload bonuses* · Milestone chip: *200,000 words: a reminder that improves your odds, not a threshold* | Side card slides in with no amounts shown. The milestone chip pops in. | — | Bed eases back |
-| 7D | 2:36 | 10s | A padlock icon sits centre-frame in the Platinum window, closing the scene. | *One contract per story* | The padlock closes with a snap. The label types in beneath it. | → whip | Soft "click" on *one contract*, with lock-close sound |
-| 8A | 2:46 | 10s | Calendar strip across three months with a timeline reading *Month ends → Report → Paid*. Two chips sit on the timeline. | *Month ends → Report → Paid* · *Gold: by the 15th of the next month* · *Platinum: in the first week of the next month* | Calendar pages flip. The two chips pop onto the timeline. | Whip → hold | Calendar page-flip on each date · bed back to normal |
-| 8B | 2:56 | 8s | Same calendar strip. A bank-window icon sits at the Paid end of the timeline. | *Within the first 15 business days of the next month* | The bank chip pops in, with a small bounce on landing. | — | Bank transfer ping on "bank account" |
-| 8C | 3:04 | 7s | Same calendar strip. A small note sits below the timeline. | *Depending on where you live, some tax may be withheld* | Note fades in. The words "some tax may be withheld" are highlighted for a moment. | → hard cut | Bed continues |
-| 9A | 3:11 | 12s | **Dark overlay** on the desk with the host's hand entering from the left. A retro window sits in the centre with two cards side by side. Left card: a key glyph. | Left card: *What's yours* · *You keep the copyright* | Window pops open. The key glyph and line slide into the left card. | Hard cut → hold | Bed continues, slightly warmer · soft "stamp" on *copyright* |
-| 9B | 3:23 | 11s | Same window. Right card holds a padlock glyph. Below it, four small chips and one wide chip. | Right card: *What we get* · *Exclusive license: the only home for your story* · chips: *Text* · *Audio* · *Video* · *Translations* · chip: *Everywhere in the world* | The padlock glyph locks and the line types in. The four chips pop in one at a time, then the wide chip. | → hold | Lock-close on *only home* |
-| 9C | 3:34 | 11s | Same window, with a banner along the bottom and a pace chip at the centre. | Banner: *Read your agreement before you sign* · Pace chip: *60,000 words\* a month is about 2,000 words a day\** | The banner slides up from the bottom. The pace chip pops last. | → whip | Tick on the pace figures |
-| 10 | 3:45 | 15s | **KEY TAKEAWAYS** window with red bullets, scrollbar and cursor. Small-type footer under the bullets. A link button sits at the bottom. | Bullets: *Gold opens to all once your story reaches 50,000 words. Platinum is invite-only (top 1%\*)* · *Gold: up to $900\* in your first four months, plus a $200\* completion bonus, with more possible after that* · *Gold pays 30%\* of Net Revenue, and it keeps going after the bonus months end* · *Platinum pays 30%\* and 10%\* (in some cases) of Net Revenue* · *Each story can have only one contract* · *Gold earnings reports arrive by the 15th of the next month. Platinum in the first week. Money reaches your bank account within the first 15 business days of the next month* · Footer: *"These are amounts you can earn, not amounts we promise. What you actually earn depends on how listeners respond to your story."* · *"The terms and conditions in your contract are the final binding ones, and this article is indicative."* · Button: *Read: How do I earn on Pocket FM? · Sherpa Academy* | Bullets cascade in. The scrollbar nudges. The cursor moves to the link button and clicks it. | Pop-open → fade to end card | Window-open pop · bed swells and resolves · cursor click on the link · music out by 4:00 |
+| Shot | Time | What we see | On-screen text | Sound |
+|---|---|---|---|---|
+| 1 | 0:00–0:10 | Stacked chapter pages appear in a computer-style window. Beside them, a phone shows an episode playing. Bars in a retro window rise slowly. | — | Soft, light music starts · page turn on "chapters" · soft chime on "playing" |
+| 2 | 0:10–0:15 | A title window with an Earn tag, three yellow dots and a dotted shadow. Logo appears top-right. | How do I earn on Pocket FM? | Short music cue, then soft music continues quieter · window-open pop |
+| 3A | 0:15–0:27 | Two cards side by side in a retro window: Gold and Platinum. | Gold · Platinum · Apply at 50,000 words · Invite only | Tick as each contract name appears · soft chime on "50,000 words" |
+| 3B | 0:27–0:39 | The same two cards. Both show what they pay, and a small label sits under Gold. | Share of what your story earns · Monthly bonuses, first 4 months | Soft music continues |
+| 4A | 0:39–0:50 | A table window titled for the Gold monthly bonus, with four month columns. Rows start to fill in. | Gold monthly bonus · Month 1 · Month 2 · Month 3 · Month 4 | Music gets a little quieter · typing ticks as numbers appear |
+| 4B | 0:50–1:02 | The table rows fill in, with Month 1 highlighted first. | Words you publish: 60,000\* · Days you publish: 28+ · Hours listeners spend on your story that month: 150 | Typing ticks |
+| 4C | 1:02–1:17 | The hours row fills across all four months. The payment row fills in. | Hours listeners spend on your story that month: 150, then 300, 450, 600 · We pay you: $200\* each month | Soft ding on "$200" · typing ticks |
+| 5A | 1:17–1:30 | Two chips appear in a retro window. | Signing bonus: $100\*, once · Month 1 word and publishing-day targets · Completion bonus: $200\*, once · Finish after Month 4, all plot threads tied up | Music lifts a little · "plus" pop for each chip |
+| 5B | 1:30–1:47 | A sum line adds the bonuses and lands on one blue chip. | 4 × $200\* · $100\* · Up to $900\* | Bigger ding on "$900" |
+| 6A | 1:47–1:58 | Four small red cost chips sit in a row at the left of a retro window. | Production costs · Distribution costs · Marketing costs · Taxes · Taken out first | Downward swoosh as each cost chip slides in · soft music continues |
+| 6B | 1:58–2:09 | An arrow moves from the cost chips to a tall blue bar. A yellow bracket marks the whole bar. | Net Revenue · 30%\* | Soft music continues |
+| 6C | 2:09–2:20 | A quick example appears. The bar shows the amount, with an arrow to your share. | Quick example · Net Revenue: $100\* · Your share: $30\* · before any tax withholding | Ding on "$30" |
+| 7A | 2:20–2:30 | A Platinum title tag sits above a retro window. | Platinum | Soft music stays on |
+| 7B | 2:30–2:42 | Three share chips appear in a row. | 30%\* · Your story, and works you actively help create · 30%\* of Net Revenue · Short-form video series based on your story · 10%\* · In some cases: works you don't actively help create | Pop for each share chip |
+| 7C | 2:42–2:54 | A small lock icon sits beside a line about contracts. A bonus line appears at the bottom. | One contract per story · New-novel and daily-upload bonuses | Soft lock click on "one contract" |
+| 8A | 2:54–3:06 | A calendar strip runs across three months with an arrow sequence. Two chips sit under it. | Month ends → Earnings report → Money reaches your bank · Gold: by the 15th of the next month · Platinum: in the first week of the next month | Calendar page flip on "every month" |
+| 8B | 3:06–3:21 | A chip shows when the money arrives. A small note sits below it. | Within the first 15 business days of the next month · Some tax may be withheld, depending on where you live | Bank notification ping on "bank account" |
+| 9A | 3:21–3:33 | Two windows side by side. The left one has a key icon and the right one has a globe. | You keep the copyright · Exclusive license | Key-turn click on "copyright" |
+| 9B | 3:33–3:45 | Four chips sit under the globe. A red strike-through crosses out one line. | Text · Audio · Video · Translations · ~~Post, sell, or license elsewhere~~ | Music gets a little quieter · soft ding on "read your agreement" |
+| 10A | 3:45–3:53 | A KEY TAKEAWAYS window with red bullets, a scrollbar and a cursor. The bullets appear one by one. | Gold opens once your story reaches 50,000 words. You apply. · Platinum: invite-only, for the top 1%\* of stories listeners. Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for. · Gold: $200\* a month in your first four months, when all three targets are hit · Up to $900\* in bonuses in your first four months, plus a $200\* completion bonus · Share of Net Revenue: 30%\* (Platinum: 10%\* in some cases) · Paid monthly. Some tax may be withheld, depending on where you live. · You keep the copyright. Pocket FM gets an exclusive license. | Window-open pop · music swells gently |
+| 10B | 3:53–4:00 | The footer lines appear under the window. The cursor moves to the link button and clicks it. | These are amounts you can earn, not amounts we promise. What you actually earn depends on how listeners respond to your story. · The terms and conditions in your contract are the final binding ones, and this article is indicative. · 60,000\* words a month is a steady pace. Make sure it fits your life before you sign. · Latest figures: the Earn page in Sherpa. · Read: How do I earn on Pocket FM? · Sherpa Academy | Cursor click on the link · music ends at 4:00 |
 
-**Shot count:** 24 · **Total:** 4:00
+**Shot count:** 21 · **Total:** 4:00
 
 ---
 
@@ -201,80 +184,75 @@ Format 16:9. Logo bug top-right from shot 2 onward. Windows pop open and close, 
 
 | Scene | Claim | Article source | Status |
 |---|---|---|---|
-| SCENE 1: COLD OPEN | You've written the chapters. Listeners can't stop playing your story. | You’ve written the chapters. Listeners can’t stop playing your story. | ✅ |
-| SCENE 1: COLD OPEN | Visual: writer character at a desk, listener icon, typed title text | — | ◻️ visual_device |
-| SCENE 3: THE SHORT ANSWER | Pocket FM offers two contracts: Gold and Platinum. | We offer two contracts: Gold and Platinum | ✅ |
-| SCENE 3: THE SHORT ANSWER | Both pay you a share of what your story earns. | Both pay you a share of what your story earns. | ✅ |
-| SCENE 3: THE SHORT ANSWER | Visual chips: Gold, Platinum, 'Share of what your story earns' | — | ◻️ visual_device |
-| SCENE 4: TWO CONTRACTS | Gold is open to all once your story reaches 50,000 words. | Gold is open to all once your story reaches 50,000 words | ✅ |
-| SCENE 4: TWO CONTRACTS | You apply once you've crossed that mark. | You apply after crossing 50,000 words on your story | ✅ |
-| SCENE 4: TWO CONTRACTS | Platinum is invite-only. We offer it to the top 1%* of stories listeners. | Platinum is invite-only. We offer it to the top 1%* of stories listeners | ✅ |
-| SCENE 4: TWO CONTRACTS | We invite stories with the strongest listener retention. | We invite stories with the strongest listener retention. | ✅ |
-| SCENE 4: TWO CONTRACTS | Table, Gold bonuses: Up to $900* in your first four months, plus a $200* completion bonus, with more possible after that | Up to $900* in your first four months, plus a $200* completion bonus, with more possible after that | ✅ |
-| SCENE 4: TWO CONTRACTS | Table, Platinum bonuses: New-novel + daily-upload bonuses | New-novel + daily-upload bonuses | ✅ |
-| SCENE 4: TWO CONTRACTS | Table, revenue share: Gold 30%* of Net Revenue; Platinum 30%* of Net Revenue (10%* in some cases) | 30%* of Net Revenue (10%* in some cases, explained below) | ✅ |
-| SCENE 4: TWO CONTRACTS | Table: Platinum 'We invite you' | We invite you | ✅ |
-| SCENE 4: TWO CONTRACTS | Blue and yellow highlights on table rows and 'invite-only' | — | ◻️ visual_device |
-| SCENE 5: GOLD BONUSES | Gold adds monthly bonuses in your first four months. | Gold adds monthly bonuses in your first four months | ✅ |
-| SCENE 5: GOLD BONUSES | For each of those months, hit all three targets and we pay you $200* a month. | For each of your first four months, hit all three targets and we pay you $200* a month | ✅ |
-|  SCENE 5: GOLD BONUSES | The three targets: 60,000 words* a month | Words you publish \| 60,000* \| 60,000* \| 60,000* \| 60,000* | ✅  |
-|  SCENE 5: GOLD BONUSES | The three targets: publishing on 28 or more days | Days you publish \| 28+ \| 28+ \| 28+ \| 28+ | ✅  |
-|  SCENE 5: GOLD BONUSES | The three targets: listeners spending 150, 300, 450, then 600 hours on your story that month | Hours listeners spend on your story that month \| 150 \| 300 \| 450 \| 600 | ✅  |
-| SCENE 5: GOLD BONUSES | Signing bonus: $100* once, for hitting Month 1's word and publishing-day targets. Listening hours don't count for that one. | Hit Month 1’s word and publishing-day targets, and we’ll pay you $100,* once. Listening hours don’t count for this one | ✅ |
-| SCENE 5: GOLD BONUSES | Completion bonus: $200* once, when you finish your story after Month 4, with every plot thread tied up. | Finish your story after Month 4, with every plot thread tied up, and we’ll pay you $200,* once. | ✅ |
-| SCENE 5: GOLD BONUSES | Add up the monthly and signing bonuses, and you can earn up to $900* in your first four months. The completion bonus comes on top. | Add up the monthly and signing bonuses, and you can earn up to $900* in bonuses in your first four months. | ✅ |
-|  SCENE 5: GOLD BONUSES | Visual table: We pay you $200* in each month column | We pay you \| $200* \| $200* \| $200* \| $200* | ✅  |
-| SCENE 5: GOLD BONUSES | Visual: green row with checkmark when targets are hit | — | ◻️ visual_device |
-| SCENE 6: GOLD REVENUE SHARE | Gold also gives you 30% of Net Revenue, and it keeps going after the bonus months end. | Gold also gives you 30%* of the Net Revenue your story earns, and it keeps going after the bonus months end | ✅ |
-| SCENE 6: GOLD REVENUE SHARE | Net Revenue is what your story earns after we take out the costs of producing, distributing, and marketing it, plus any taxes. | Net Revenue is what your story earns on Pocket FM after we take out the costs of producing, distributing, and marketing it, plus any taxes | ✅ |
-| SCENE 6: GOLD REVENUE SHARE | Quick example: if your story's Net Revenue for a month is $100, $30 of it is yours, before any tax withholding. | Quick example: if your story’s Net Revenue for a month is $100,* $30* of it is yours (before any tax withholding) | ✅ |
-| SCENE 6: GOLD REVENUE SHARE | Visual: bar labelled Net Revenue with 30% bracket and worked-example strip | — | ◻️ visual_device |
-| SCENE 7: PLATINUM | On Platinum, you earn 30% of Net Revenue from your story, and from works based on it that you actively help create. | 30%* of Net Revenue from your story, and from works based on it that you actively help create | ✅ |
-| SCENE 7: PLATINUM | You also earn 30% from short-form video series based on your story. | 30%* of Net Revenue from short-form video series based on your story | ✅ |
-| SCENE 7: PLATINUM | In some cases, 10% of Net Revenue comes from works based on your story that you don't actively help create. | 10%* of Net Revenue from works based on your story that you don’t actively help create | ✅ |
-| SCENE 7: PLATINUM | Platinum also comes with new-novel and daily-upload bonuses. | Platinum also comes with new-novel and daily-upload bonuses | ✅ |
-| SCENE 7: PLATINUM | Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for. | Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for | ✅ |
-| SCENE 7: PLATINUM | Each story can have only one contract, so signing one closes the other. | Each story can have only one contract, so signing one closes the other | ✅ |
-| SCENE 7: PLATINUM | Visual: padlock 'One contract per story', yellow bullets, side card with no amounts | — | ◻️ visual_device |
-| SCENE 8: WHEN YOU GET PAID | Your revenue share is paid every month. | We pay your revenue share every month | ✅ |
-| SCENE 8: WHEN YOU GET PAID | Gold earnings reports arrive by the 15th of the next month. | Gold: by the 15th of the next month. Platinum: in the first week of the next month | ✅ |
-| SCENE 8: WHEN YOU GET PAID | Platinum reports arrive in the first week of the next month. | Gold: by the 15th of the next month. Platinum: in the first week of the next month | ✅ |
-| SCENE 8: WHEN YOU GET PAID | The money reaches your bank account within the first 15 business days of the next month. | The money reaches your bank account within the first 15 business days of the next month | ✅ |
-| SCENE 8: WHEN YOU GET PAID | Depending on where you live, some tax may be withheld. | Depending on where you live, some tax may be withheld. | ✅ |
-| SCENE 8: WHEN YOU GET PAID | Visual: calendar strip, timeline 'Month ends → Report → Paid', bank ping | — | ◻️ visual_device |
-| SCENE 9: BEFORE YOU SIGN | You keep the copyright. The story is yours, always. | You keep the copyright. The story is yours, always | ✅ |
-| SCENE 9: BEFORE YOU SIGN | Pocket FM gets an exclusive license. Once you sign, it becomes the only home for your story: text, audio, video, and translations, everywhere in the world. | We get an exclusive license. Once you sign, Pocket FM becomes the only home for your story: text, audio, video, and translations, everywhere in the world | ✅ |
-| SCENE 9: BEFORE YOU SIGN | Your agreement has the full details, so read it before you sign. | Your agreement has the full details, so read it before you sign | ✅ |
-| SCENE 9: BEFORE YOU SIGN | Good to know: 60,000 words a month is about 2,000 words a day. It's a steady pace, so make sure it fits your life before you sign. | Good to know: 60,000 words* a month is about 2,000 words a day*. It’s a steady pace, so make sure it fits your life before you sign | ✅ |
-| SCENE 9: BEFORE YOU SIGN | Visual: key and padlock cards, four format chips, banner 'Read your agreement before you sign' | — | ◻️ visual_device |
-| SCENE 10: KEY TAKEAWAYS & CTA | Two contracts: Gold and Platinum. Both pay a share of your story's earnings. | We offer two contracts: Gold and Platinum | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | These are amounts you can earn, not amounts we promise. | These are amounts you can earn, not amounts we promise. What you actually earn depends on how listeners respond to your story | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Key takeaways: Gold opens to all once your story reaches 50,000 words. Platinum is invite-only (top 1%*). | Platinum is invite-only. We offer it to the top 1%* of stories listeners | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Key takeaways: Gold: up to $900* in your first four months, plus a $200* completion bonus, with more possible after that | Up to $900* in your first four months, plus a $200* completion bonus, with more possible after that | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Key takeaways: Gold pays 30%* of Net Revenue, and it keeps going after the bonus months end | Gold also gives you 30%* of the Net Revenue your story earns, and it keeps going after the bonus months end | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Key takeaways: Platinum pays 30%* and 10%* (in some cases) of Net Revenue | 30%* of Net Revenue (10%* in some cases, explained below) | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Key takeaways: Each story can have only one contract | Each story can have only one contract, so signing one closes the other | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Key takeaways: Gold earnings reports by the 15th; Platinum in the first week; money within the first 15 business days | The money reaches your bank account within the first 15 business days of the next month | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Footer: The terms and conditions in your contract are the final binding ones, and this article is indicative. | The terms and conditions in your contract are the final binding ones, and this article is indicative. | ✅ |
-| SCENE 10: KEY TAKEAWAYS & CTA | Cursor click on link 'Read: How do I earn on Pocket FM? · Sherpa Academy' | — | ◻️ visual_device |
+| 1 | You've written the chapters. Listeners can't stop playing your story. | You’ve written the chapters. Listeners can’t stop playing your story. | ✅ |
+| 1 | So how do you earn on Pocket FM? | How do you earn on Pocket FM? | ✅ |
+| 1 | Bars in a retro window rise slowly, with no numbers shown. | — | ◻️ visual_device |
+| 2 | Title window reads 'How do I earn on Pocket FM?' | How do I earn on Pocket FM? | ✅ |
+| 2 | Earn tag, three yellow dots, Sherpa Academy logo in corner. | — | ◻️ visual_device |
+| 3 | We offer two contracts: Gold and Platinum. | We offer two contracts: Gold and Platinum | ✅ |
+| 3 | Gold is open to all once your story reaches 50,000 words. You apply. | Gold is open to all once your story reaches 50,000 words | ✅ |
+| 3 | Platinum is invite-only. We offer it to the top 1% of stories listeners. | Platinum is invite-only. We offer it to the top 1%* of stories listeners | ✅ |
+| 3 | Both pay you a share of what your story earns. Gold adds monthly bonuses in your first four months. | Both pay you a share of what your story earns. Gold adds monthly bonuses in your first four months | ✅ |
+| 3 | Cards show 'Apply at 50,000 words', 'Invite only', 'Share of what your story earns' and 'Monthly bonuses, first 4 months'. | You apply after crossing 50,000 words on your story | ✅ |
+| 4 | On Gold, for each of your first four months, hit all three targets. We pay you $200 a month. | For each of your first four months, hit all three targets and we pay you $200* a month: | ✅ |
+| 4 | In Month 1, you need 60,000 words, 28 or more publishing days, and 150 hours. | Days you publish \| 28+ \| 28+ \| 28+ \| 28+ | ✅ |
+| 4 | Hours are what listeners spend on your story that month. | Hours listeners spend on your story that month | ✅ |
+| 4 | Words and days stay the same each month. Listening hours go up: 300 in Month 2, 450 in Month 3, 600 in Month 4. | Hours listeners spend on your story that month \| 150 \| 300 \| 450 \| 600 | ✅ |
+| 4 | Table rows fill in: words 60,000 each month, days 28+, hours 150, 300, 450, 600, pay $200 each month. | Words you publish \| 60,000* \| 60,000* \| 60,000* \| 60,000* | ✅ |
+| 5 | There are two extra bonuses. | Two extra bonuses | ✅ |
+| 5 | Signing bonus is $100. Hit Month 1's word and publishing-day targets, and we pay $100, once. Listening hours don't count for this one. | $100* signing bonus. Hit Month 1’s word and publishing-day targets, and we’ll pay you $100,* once. Listening hours don’t count for this one | ✅ |
+| 5 | Completion bonus is $200. Finish your story after Month 4, with every plot thread tied up, and we pay $200, once. | $200* completion bonus. Finish your story after Month 4, with every plot thread tied up, and we’ll pay you $200,* once. | ✅ |
+| 5 | Add up the monthly and signing bonuses, and you can earn up to $900 in your first four months. | Add up the monthly and signing bonuses, and you can earn up to $900* in bonuses in your first four months. | ✅ |
+| 5 | Sum line adds 4 × $200 and $100 to reach Up to $900. | Add up the monthly and signing bonuses, and you can earn up to $900* | ✅ |
+| 6 | Both contracts pay a share of Net Revenue. On Gold, that share is 30%, and it keeps going after the bonus months end. | Gold also gives you 30%* of the Net Revenue your story earns, and it keeps going after the bonus months end | ✅ |
+| 6 | Net Revenue is what your story earns on Pocket FM, after we take out the costs of producing, distributing, and marketing it. Then any taxes come out too. | Net Revenue is what your story earns on Pocket FM after we take out the costs of producing, distributing, and marketing it, plus any taxes | ✅ |
+| 6 | Quick example: if Net Revenue for a month is $100, $30 is yours, before any tax withholding. | Quick example: if your story’s Net Revenue for a month is $100,* $30* of it is yours (before any tax withholding) | ✅ |
+| 6 | Four cost and tax chips are taken out before the Net Revenue bar; arrow shows the flow to Net Revenue. | after we take out the costs of producing, distributing, and marketing it, plus any taxes | ✅ |
+| 7 | Platinum is invite-only. We invite stories with the strongest listener retention. | We invite stories with the strongest listener retention. | ✅ |
+| 7 | On Platinum, you earn 30% of Net Revenue from your story, and from works based on it that you actively help create. | 30%* of Net Revenue from your story, and from works based on it that you actively help create | ✅ |
+| 7 | You also earn 30% of Net Revenue from short-form video series based on your story. | 30%* of Net Revenue from short-form video series based on your story | ✅ |
+| 7 | In some cases, you earn 10% of Net Revenue from works based on your story that you don't actively help create. | 10%* of Net Revenue from works based on your story that you don’t actively help create | ✅ |
+| 7 | Platinum also comes with new-novel and daily-upload bonuses. | Platinum also comes with new-novel and daily-upload bonuses | ✅ |
+| 7 | Each story can have only one contract, so signing one closes the other. | Each story can have only one contract, so signing one closes the other | ✅ |
+| 8 | You get paid every month. | We pay your revenue share every month | ✅ |
+| 8 | Gold: we send your earnings report by the 15th of the next month. | Gold: by the 15th of the next month. | ✅ |
+| 8 | Platinum: in the first week of the next month. | Platinum: in the first week of the next month | ✅ |
+| 8 | The money reaches your bank account within the first 15 business days of the next month. | The money reaches your bank account within the first 15 business days of the next month | ✅ |
+| 8 | Depending on where you live, some tax may be withheld. | Depending on where you live, some tax may be withheld. | ✅ |
+| 9 | You keep the copyright. The story is yours, always. | You keep the copyright. The story is yours, always | ✅ |
+| 9 | We get an exclusive license. Pocket FM is the only home for your story: text, audio, video, and translations, everywhere in the world. | Once you sign, Pocket FM becomes the only home for your story: text, audio, video, and translations, everywhere in the world. | ✅ |
+| 9 | Please don't post, sell, or license it anywhere else. | Please don’t post, sell, or license it anywhere else. | ✅ |
+| 9 | Read your agreement before you sign. | Your agreement has the full details, so read it before you sign | ✅ |
+| 10 | These are amounts you can earn, not amounts we promise. | These are amounts you can earn, not amounts we promise. | ✅ |
+| 10 | Read your contract before you sign. | Your agreement has the full details, so read it before you sign | ✅ |
+| 10 | Gold opens once your story reaches 50,000 words. You apply. | Gold is open to all once your story reaches 50,000 words | ✅ |
+| 10 | Platinum: invite-only, for the top 1% of stories listeners. Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for. | Publishing at least 200,000 words is a reminder that improves your odds, not a threshold you must wait for. | ✅ |
+| 10 | Gold: $200 a month in your first four months, when all three targets are hit. | For each of your first four months, hit all three targets and we pay you $200* a month: | ✅ |
+| 10 | Up to $900 in bonuses in your first four months, plus a $200 completion bonus. | Add up the monthly and signing bonuses, and you can earn up to $900* in bonuses in your first four months. | ✅ |
+| 10 | Share of Net Revenue: 30% (Platinum: 10% in some cases). | 30%* of Net Revenue \| 30%* of Net Revenue (10%* in some cases, explained below) | ✅ |
+| 10 | Paid monthly. Some tax may be withheld, depending on where you live. | We pay your revenue share every month | ✅ |
+| 10 | You keep the copyright. Pocket FM gets an exclusive license. | You keep the copyright. The story is yours, always | ✅ |
+| 10 | 60,000 words a month is a steady pace. Make sure it fits your life before you sign. | It’s a steady pace, so make sure it fits your life before you sign | ✅ |
+| 10 | Latest figures: the Earn page in Sherpa. | You’ll find the latest ones on the Earn page in Sherpa | ✅ |
+| 10 | Cursor clicks link: Read: How do I earn on Pocket FM? · Sherpa Academy. | — | ◻️ visual_device |
 
 **⚠️ Flags for a human reviewer**
 
 **Automatic checks (numbers, pacing, unresolved claims)**
-1. Scene 10: KEY TAKEAWAYS & CTA (3:45–4:00): 92 wpm (target 115-165)
+1. Scene 1: HOOK (0:00–0:10): 108 wpm (target 115-165)
+2. Scene 10: KEY TAKEAWAYS & CTA (3:45–4:00): 64 wpm (target 115-165)
 
 **Fact-checker flags**
-1. Asterisks: the video shows asterisks 'exactly as on the site' on 1%, $900, $200 (monthly, signing and completion), $100, 30% (Gold and Platinum), 10%, 60,000 words, 2,000 words a day and the $100/$30 example. The article never explains what the asterisk means. Confirm the meaning before production.
-2. Figures without an asterisk in the article: 50,000 words, 28+ days, the 150/300/450/600 hour targets, 200,000 words, the 15th of the month and 15 business days. Confirm these are firm.
-3. Platinum 10% 'in some cases': the article only says 'explained below' and then explains works the writer does not actively help create. The trigger for the 10% rate should be confirmed. Note that the 'in some cases' wording comes from the table, not the Platinum bullets.
-4. Platinum new-novel and daily-upload bonuses: no amounts or conditions are given anywhere. The visuals show the card with no amounts, but viewers may still expect detail. Confirm what these are before publishing.
-5. Listening-hour targets: the article does not say whether 150, 300, 450 and 600 are monthly or cumulative. The video's 'that month' wording turns this into a specific reading on screen. Confirm with the product team.
-6. Eligibility for Gold: the article says Gold is 'open to all' after 50,000 words and also says 'You apply after crossing 50,000 words'. Confirm whether eligibility is automatic or requires an application. The video says 'You apply once you've crossed that mark'.
-7. Tax: the Net Revenue definition already deducts taxes, and the payment section says tax may be withheld. Check whether the $30 example and the withholding line describe the same deduction or a second one.
-8. Top 1%: the article does not say what the top 1% is measured against or how often Platinum invitations are reviewed. The video says 'top 1%' with no further explanation.
-9. Date-dependent content: bonus amounts and the Gold/Platinum terms are described as the latest on the Earn page in Sherpa and may change. Re-check the figures on the recording date.
-10. Left out for time: the article's 'More than money' section (extra marketing push for contracted stories that keep publishing, and access to account managers or editors) is not in the video.
-11. Left out for time: the completion bonus is paid with the next monthly payout after a completeness check, and the Platinum audio-adaptation example is not explained.
-12. Left out for time: the Platinum table note 'explained below' is dropped from the on-screen table, so the 10% condition is not shown as explained.
-13. Left out for time: the Net Revenue cost categories (producing, distributing, marketing) have no amounts in the article, so the video should not imply a breakdown.
-14. Article's caveat 'the article is indicative' and 'amounts you can earn, not amounts we promise' are both kept in the footer. Keep them on screen for the full run time of the takeaways.
+1. Asterisks: the article puts asterisks on $200, $100, $900, $200 completion, 30%, 10%, 1%, 60,000 words, 2,000 words a day and the $100/$30 example, but never says what they mean. The video shows the same asterisks and does not explain them either. Check before production.
+2. Daily pace: the article says 60,000 words a month is about 2,000 words a day. Spread over the 28 required publishing days it is about 2,143 a day, so the 2,000 figure assumes about 30 days. The video drops the 2,000 figure, but if it is reintroduced, the basis needs stating.
+3. Monthly listening hours: the article does not say whether 150, 300, 450 and 600 are per-month targets or cumulative. The video's visual shows the sequence 150, then 300, 450, 600, which reads as cumulative. Confirm with the contract before production.
+4. Completion bonus: the article says Pocket FM checks the story is complete and pays the bonus with the next monthly payout. Neither point is in the video. The article also does not say how completeness is checked.
+5. Gold bonuses: the article says more bonuses are possible after the first four months, without naming them. The video omits this.
+6. Platinum bonuses: new-novel and daily-upload bonuses are named with no amounts or conditions. The video mentions them without detail, which is fine, but viewers may expect figures.
+7. Platinum invitation: the article gives no timing or process beyond the top 1% and retention criteria. The 200,000 word point is in the video only as a reminder that improves odds.
+8. Date-dependent content: all bonus amounts, eligibility rules and revenue shares may change. The article points to the Earn page for the latest figures. Review on each publication date.
+9. Omitted for time: the article says contracted stories that keep publishing may get an extra marketing push and access to account managers or editors. The video leaves this out.
+10. Takeaway bullet: 'Share of Net Revenue: 30% (Platinum: 10% in some cases)' drops the main 30% Platinum share and the fact that the 10% applies only to works the writer does not actively help create.
+11. Calendar visual: the three-month strip and the Gold/Platinum deadline chips imply a fixed schedule. The article gives relative deadlines only (by the 15th of the next month, first week, within 15 business days), so the visual should not show specific dates.
+12. Net Revenue example: the $100 example is labelled 'quick example' in the article and its asterisks are unexplained. The video presents it as worked math, so keep the label clear.
+13. Contract precedence: the article says the contract's terms are binding and the article is indicative. The video's footer says this, but the Scene 9 exclusive license language should be checked against the actual agreement.
